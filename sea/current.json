@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "release": "bf35b18d35c2aecbb369c65df744ced898815d85486a7dc60e769795369c5bf9",
-  "path": "releases/bf35b18d35c2aecbb369c65df744ced898815d85486a7dc60e769795369c5bf9/pack.json",
-  "sha256": "bf35b18d35c2aecbb369c65df744ced898815d85486a7dc60e769795369c5bf9",
+  "release": "2daeb76ccc5d6cd9a198bfb894bae66dad4d8e24999aef0223a6bd73ac3365fd",
+  "path": "releases/2daeb76ccc5d6cd9a198bfb894bae66dad4d8e24999aef0223a6bd73ac3365fd/pack.json",
+  "sha256": "2daeb76ccc5d6cd9a198bfb894bae66dad4d8e24999aef0223a6bd73ac3365fd",
   "bytes": 32507,
   "cutoff": "2026-11-27"
 }
