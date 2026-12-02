@@ -544,5 +544,19 @@
     "sha256": "8ebca7b4c08c7c40b8ecd09d8e7d0168e41e7bc307a307b573c85dd2b9a089fa",
     "status": "importado",
     "rows": 8
+  },
+  {
+    "date": "2026-11-30",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11052895/8780586-boletin-de-abastecimiento-y-precios-de-aves-30-11-2026.pdf?v=1796075499",
+    "sha256": "6545faa1617689611caf05fd7fbced5b7588ff38ee93d296f8cf6c6d6968576a",
+    "status": "importado",
+    "rows": 7
+  },
+  {
+    "date": "2026-12-01",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11057988/8885873-boletin-de-abastecimiento-y-precios-de-aves-01-12-2026.pdf?v=1796151281",
+    "sha256": "a8da17ea67321360013ff16e1c8d60278233e79b666caca798499cb19a9d4bc2",
+    "status": "importado",
+    "rows": 8
   }
 ]

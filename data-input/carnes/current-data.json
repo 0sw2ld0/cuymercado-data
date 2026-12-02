@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-11-28T22:12:18.025820+00:00",
-  "cutoff": "2026-11-27",
+  "checkedAt": "2026-12-02T13:12:37.597141+00:00",
+  "cutoff": "2026-12-01",
   "collectionURL": "https://www.gob.pe/institucion/midagri/colecciones/4-boletin-diario-de-comercializacion-y-precio-de-aves",
   "coverage": "Pollo, gallina y huevo de Lima Metropolitana y jurel y bonito de los terminales pesqueros de Villa María del Triunfo y Ventanilla, según el boletín diario de aves de MIDAGRI desde su formato de agosto de 2026. Solo días con boletín publicado; cada precio conserva su etapa (granja, mayorista o consumidor) y su mercado. Res y cerdo no tienen una fuente oficial diaria verificada.",
   "beefPork": "No se encontró una serie oficial diaria y verificable de precios de res y cerdo en soles por kg: el portal SISAP presentó un certificado TLS vencido y el INEI publica variaciones porcentuales, no precios.",
@@ -3326,6 +3326,111 @@
       "price": 7.0,
       "url": "https://cdn.www.gob.pe/uploads/document/file/11043431/8780586-boletin-de-abastecimiento-y-precios-de-aves-27-11-2026.pdf?v=1795810699",
       "sha256": "8ebca7b4c08c7c40b8ecd09d8e7d0168e41e7bc307a307b573c85dd2b9a089fa"
+    },
+    {
+      "series": "gallina-colorada",
+      "date": "2026-11-30",
+      "price": 6.5,
+      "url": "https://cdn.www.gob.pe/uploads/document/file/11052895/8780586-boletin-de-abastecimiento-y-precios-de-aves-30-11-2026.pdf?v=1796075499",
+      "sha256": "6545faa1617689611caf05fd7fbced5b7588ff38ee93d296f8cf6c6d6968576a"
+    },
+    {
+      "series": "gallina-reproductora",
+      "date": "2026-11-30",
+      "price": 6.7,
+      "url": "https://cdn.www.gob.pe/uploads/document/file/11052895/8780586-boletin-de-abastecimiento-y-precios-de-aves-30-11-2026.pdf?v=1796075499",
+      "sha256": "6545faa1617689611caf05fd7fbced5b7588ff38ee93d296f8cf6c6d6968576a"
+    },
+    {
+      "series": "huevo-rosado",
+      "date": "2026-11-30",
+      "price": 4.95,
+      "url": "https://cdn.www.gob.pe/uploads/document/file/11052895/8780586-boletin-de-abastecimiento-y-precios-de-aves-30-11-2026.pdf?v=1796075499",
+      "sha256": "6545faa1617689611caf05fd7fbced5b7588ff38ee93d296f8cf6c6d6968576a"
+    },
+    {
+      "series": "jurel",
+      "date": "2026-11-30",
+      "price": 10.0,
+      "url": "https://cdn.www.gob.pe/uploads/document/file/11052895/8780586-boletin-de-abastecimiento-y-precios-de-aves-30-11-2026.pdf?v=1796075499",
+      "sha256": "6545faa1617689611caf05fd7fbced5b7588ff38ee93d296f8cf6c6d6968576a"
+    },
+    {
+      "series": "pollo-consumidor",
+      "date": "2026-11-30",
+      "price": 11.2,
+      "url": "https://cdn.www.gob.pe/uploads/document/file/11052895/8780586-boletin-de-abastecimiento-y-precios-de-aves-30-11-2026.pdf?v=1796075499",
+      "sha256": "6545faa1617689611caf05fd7fbced5b7588ff38ee93d296f8cf6c6d6968576a"
+    },
+    {
+      "series": "pollo-granja",
+      "date": "2026-11-30",
+      "price": 6.8,
+      "url": "https://cdn.www.gob.pe/uploads/document/file/11052895/8780586-boletin-de-abastecimiento-y-precios-de-aves-30-11-2026.pdf?v=1796075499",
+      "sha256": "6545faa1617689611caf05fd7fbced5b7588ff38ee93d296f8cf6c6d6968576a"
+    },
+    {
+      "series": "pollo-mayorista",
+      "date": "2026-11-30",
+      "price": 7.0,
+      "url": "https://cdn.www.gob.pe/uploads/document/file/11052895/8780586-boletin-de-abastecimiento-y-precios-de-aves-30-11-2026.pdf?v=1796075499",
+      "sha256": "6545faa1617689611caf05fd7fbced5b7588ff38ee93d296f8cf6c6d6968576a"
+    },
+    {
+      "series": "bonito",
+      "date": "2026-12-01",
+      "price": 8.0,
+      "url": "https://cdn.www.gob.pe/uploads/document/file/11057988/8885873-boletin-de-abastecimiento-y-precios-de-aves-01-12-2026.pdf?v=1796151281",
+      "sha256": "a8da17ea67321360013ff16e1c8d60278233e79b666caca798499cb19a9d4bc2"
+    },
+    {
+      "series": "gallina-colorada",
+      "date": "2026-12-01",
+      "price": 6.5,
+      "url": "https://cdn.www.gob.pe/uploads/document/file/11057988/8885873-boletin-de-abastecimiento-y-precios-de-aves-01-12-2026.pdf?v=1796151281",
+      "sha256": "a8da17ea67321360013ff16e1c8d60278233e79b666caca798499cb19a9d4bc2"
+    },
+    {
+      "series": "gallina-reproductora",
+      "date": "2026-12-01",
+      "price": 6.63,
+      "url": "https://cdn.www.gob.pe/uploads/document/file/11057988/8885873-boletin-de-abastecimiento-y-precios-de-aves-01-12-2026.pdf?v=1796151281",
+      "sha256": "a8da17ea67321360013ff16e1c8d60278233e79b666caca798499cb19a9d4bc2"
+    },
+    {
+      "series": "huevo-rosado",
+      "date": "2026-12-01",
+      "price": 4.95,
+      "url": "https://cdn.www.gob.pe/uploads/document/file/11057988/8885873-boletin-de-abastecimiento-y-precios-de-aves-01-12-2026.pdf?v=1796151281",
+      "sha256": "a8da17ea67321360013ff16e1c8d60278233e79b666caca798499cb19a9d4bc2"
+    },
+    {
+      "series": "jurel",
+      "date": "2026-12-01",
+      "price": 11.4,
+      "url": "https://cdn.www.gob.pe/uploads/document/file/11057988/8885873-boletin-de-abastecimiento-y-precios-de-aves-01-12-2026.pdf?v=1796151281",
+      "sha256": "a8da17ea67321360013ff16e1c8d60278233e79b666caca798499cb19a9d4bc2"
+    },
+    {
+      "series": "pollo-consumidor",
+      "date": "2026-12-01",
+      "price": 11.2,
+      "url": "https://cdn.www.gob.pe/uploads/document/file/11057988/8885873-boletin-de-abastecimiento-y-precios-de-aves-01-12-2026.pdf?v=1796151281",
+      "sha256": "a8da17ea67321360013ff16e1c8d60278233e79b666caca798499cb19a9d4bc2"
+    },
+    {
+      "series": "pollo-granja",
+      "date": "2026-12-01",
+      "price": 6.81,
+      "url": "https://cdn.www.gob.pe/uploads/document/file/11057988/8885873-boletin-de-abastecimiento-y-precios-de-aves-01-12-2026.pdf?v=1796151281",
+      "sha256": "a8da17ea67321360013ff16e1c8d60278233e79b666caca798499cb19a9d4bc2"
+    },
+    {
+      "series": "pollo-mayorista",
+      "date": "2026-12-01",
+      "price": 7.0,
+      "url": "https://cdn.www.gob.pe/uploads/document/file/11057988/8885873-boletin-de-abastecimiento-y-precios-de-aves-01-12-2026.pdf?v=1796151281",
+      "sha256": "a8da17ea67321360013ff16e1c8d60278233e79b666caca798499cb19a9d4bc2"
     }
   ]
 }
