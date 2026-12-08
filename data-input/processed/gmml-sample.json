@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-07",
   "market": "Gran Mercado Mayorista de Lima",
   "source": "MIDAGRI · SISAP",
-  "url": "https://cdn.www.gob.pe/uploads/document/file/11083177/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-04-12-2026.pdf?v=1796422534",
-  "sha256": "5c5b4a2df9a8d2c2147f4451d703687b7aaa16e9e8c99cb14460279cadf80775",
+  "url": "https://cdn.www.gob.pe/uploads/document/file/11089537/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-07-12-2026.pdf?v=1796668014",
+  "sha256": "63bc86764732a1ff768a2f093b054a231e9e8d70953aabe254ed6912ce91a1d4",
   "coverage": "72 productos del reporte; unidades originales, sin conversiones.",
   "products": [
     {
       "name": "Acelga",
       "unit": "atado",
       "previous": 4.38,
-      "price": 4.38,
+      "price": 4.63,
       "tonnes": null,
       "page": 2
     },
@@ -18,23 +18,23 @@
       "name": "Aji Amarillo Seco",
       "unit": "kg",
       "previous": 14.5,
-      "price": 14.5,
-      "tonnes": 24.0,
+      "price": 14.63,
+      "tonnes": null,
       "page": 2
     },
     {
       "name": "Aji Escabeche",
       "unit": "kg",
       "previous": 4.25,
-      "price": 4.25,
-      "tonnes": 149.0,
+      "price": 4.33,
+      "tonnes": 37.0,
       "page": 2
     },
     {
       "name": "Aji Montaña",
       "unit": "kg",
-      "previous": 2.63,
-      "price": 2.38,
+      "previous": 2.38,
+      "price": 2.63,
       "tonnes": null,
       "page": 2
     },
@@ -42,32 +42,32 @@
       "name": "Aji Panca",
       "unit": "kg",
       "previous": 16.63,
-      "price": 16.63,
-      "tonnes": 2.0,
+      "price": 16.75,
+      "tonnes": 40.0,
       "page": 2
     },
     {
       "name": "Aji Paprika",
       "unit": "kg",
       "previous": 17.38,
-      "price": 17.38,
+      "price": 17.25,
       "tonnes": null,
       "page": 2
     },
     {
       "name": "Aji Rocoto",
       "unit": "cajón",
-      "previous": 37.5,
-      "price": 37.5,
-      "tonnes": 150.0,
+      "previous": 35.0,
+      "price": 33.75,
+      "tonnes": 163.0,
       "page": 2
     },
     {
       "name": "Ajo Criollo O Napuri",
       "unit": "kg",
-      "previous": 6.63,
+      "previous": 6.38,
       "price": 6.63,
-      "tonnes": 137.0,
+      "tonnes": 251.0,
       "page": 2
     },
     {
@@ -75,165 +75,165 @@
       "unit": "kg",
       "previous": 8.5,
       "price": 8.63,
-      "tonnes": 107.0,
+      "tonnes": 8.0,
       "page": 2
     },
     {
       "name": "Albahaca",
       "unit": "atado",
-      "previous": 3.0,
-      "price": 2.88,
-      "tonnes": 17.0,
+      "previous": 2.88,
+      "price": 3.0,
+      "tonnes": 25.0,
       "page": 2
     },
     {
       "name": "Alcachofa",
       "unit": "docena",
-      "previous": 22.75,
-      "price": 22.25,
-      "tonnes": 1.0,
+      "previous": 22.0,
+      "price": 22.0,
+      "tonnes": null,
       "page": 2
     },
     {
       "name": "Apio",
       "unit": "atado",
-      "previous": 22.5,
-      "price": 22.0,
-      "tonnes": 54.0,
+      "previous": 22.25,
+      "price": 22.5,
+      "tonnes": 29.0,
       "page": 2
     },
     {
       "name": "Arveja Verde Americana",
       "unit": "kg",
-      "previous": 5.08,
-      "price": 5.53,
-      "tonnes": 123.0,
+      "previous": 6.08,
+      "price": 6.88,
+      "tonnes": 23.0,
       "page": 2
     },
     {
       "name": "Arveja Verde Blanca Serrana",
       "unit": "kg",
-      "previous": 3.08,
-      "price": 2.88,
-      "tonnes": 40.0,
+      "previous": 2.88,
+      "price": 3.33,
+      "tonnes": 47.0,
       "page": 2
     },
     {
       "name": "Berenjena",
       "unit": "docena",
-      "previous": 20.5,
-      "price": 20.5,
-      "tonnes": 6.0,
+      "previous": 20.0,
+      "price": 19.5,
+      "tonnes": null,
       "page": 2
     },
     {
       "name": "Beterraga",
       "unit": "atado",
-      "previous": 3.25,
-      "price": 3.25,
-      "tonnes": 58.0,
+      "previous": 3.33,
+      "price": 3.2,
+      "tonnes": 36.0,
       "page": 2
     },
     {
       "name": "Brocoli",
       "unit": "kg",
-      "previous": 4.63,
-      "price": 4.38,
-      "tonnes": 51.0,
+      "previous": 4.38,
+      "price": 4.63,
+      "tonnes": 39.0,
       "page": 2
     },
     {
       "name": "Caigua (Selva)",
       "unit": "cajón",
-      "previous": 45.0,
-      "price": 46.25,
-      "tonnes": 5.0,
+      "previous": 46.25,
+      "price": 45.0,
+      "tonnes": null,
       "page": 2
     },
     {
       "name": "Camote Amarillo",
       "unit": "kg",
-      "previous": 1.08,
-      "price": 0.98,
-      "tonnes": 331.0,
+      "previous": 0.95,
+      "price": 1.05,
+      "tonnes": 70.0,
       "page": 2
     },
     {
       "name": "Camote Morado",
       "unit": "kg",
-      "previous": 2.8,
-      "price": 2.35,
-      "tonnes": 60.0,
+      "previous": 2.35,
+      "price": 2.58,
+      "tonnes": 16.0,
       "page": 2
     },
     {
       "name": "Cebolla Cabeza Blanca",
       "unit": "kg",
-      "previous": 2.75,
+      "previous": 2.78,
       "price": 2.78,
-      "tonnes": 30.0,
+      "tonnes": 47.0,
       "page": 2
     },
     {
       "name": "Cebolla Cabeza Roja",
       "unit": "kg",
-      "previous": 2.95,
-      "price": 2.95,
-      "tonnes": 680.0,
+      "previous": 3.0,
+      "price": 3.13,
+      "tonnes": 1565.0,
       "page": 2
     },
     {
       "name": "Cebolla China",
       "unit": "atado grande",
-      "previous": 7.25,
-      "price": 7.5,
-      "tonnes": 12.0,
+      "previous": 7.63,
+      "price": 7.63,
+      "tonnes": 14.0,
       "page": 2
     },
     {
       "name": "Choclo (Tipo Cusco)",
       "unit": "ciento",
-      "previous": 235.0,
-      "price": 197.5,
-      "tonnes": 310.0,
+      "previous": 197.5,
+      "price": 217.5,
+      "tonnes": 128.0,
       "page": 2
     },
     {
       "name": "Col China/Longapa",
       "unit": "docena",
-      "previous": 85.0,
-      "price": 85.0,
-      "tonnes": 27.0,
+      "previous": 86.25,
+      "price": 86.25,
+      "tonnes": 2.0,
       "page": 2
     },
     {
       "name": "Col Corazon",
       "unit": "docena",
-      "previous": 41.25,
-      "price": 41.25,
-      "tonnes": 27.0,
+      "previous": 43.75,
+      "price": 45.0,
+      "tonnes": 33.0,
       "page": 2
     },
     {
       "name": "Coliflor",
       "unit": "docena",
       "previous": 41.25,
-      "price": 41.25,
-      "tonnes": 16.0,
+      "price": 40.0,
+      "tonnes": 4.0,
       "page": 2
     },
     {
       "name": "Culantro",
       "unit": "atado",
-      "previous": 5.63,
-      "price": 6.5,
-      "tonnes": 19.0,
+      "previous": 7.5,
+      "price": 7.63,
+      "tonnes": 15.0,
       "page": 2
     },
     {
       "name": "Esparrago",
       "unit": "paquete",
-      "previous": 3.63,
+      "previous": 3.58,
       "price": 3.58,
       "tonnes": null,
       "page": 2
@@ -241,9 +241,9 @@
     {
       "name": "Espinaca",
       "unit": "kg",
-      "previous": 3.63,
-      "price": 3.38,
-      "tonnes": 132.0,
+      "previous": 3.5,
+      "price": 3.63,
+      "tonnes": 160.0,
       "page": 2
     },
     {
@@ -251,247 +251,247 @@
       "unit": "kg",
       "previous": 2.5,
       "price": 2.5,
-      "tonnes": 16.0,
+      "tonnes": 12.0,
       "page": 2
     },
     {
       "name": "Frijol Verde Canario",
       "unit": "kg",
-      "previous": 7.88,
-      "price": 7.88,
+      "previous": 7.83,
+      "price": 8.2,
       "tonnes": null,
       "page": 2
     },
     {
       "name": "Haba Verde Serrana",
       "unit": "kg",
-      "previous": 2.88,
-      "price": 3.13,
-      "tonnes": 43.0,
+      "previous": 3.18,
+      "price": 3.28,
+      "tonnes": 13.0,
       "page": 2
     },
     {
       "name": "Hierba Buena",
       "unit": "atado",
-      "previous": 2.25,
-      "price": 2.25,
-      "tonnes": 4.0,
+      "previous": 2.2,
+      "price": 2.3,
+      "tonnes": 6.0,
       "page": 2
     },
     {
       "name": "Holantau/Organica",
       "unit": "kg",
-      "previous": 9.0,
-      "price": 9.0,
+      "previous": 8.88,
+      "price": 8.88,
       "tonnes": null,
       "page": 2
     },
     {
       "name": "Huacatay",
       "unit": "atado",
-      "previous": 4.38,
-      "price": 4.0,
-      "tonnes": 9.0,
+      "previous": 4.0,
+      "price": 4.13,
+      "tonnes": 4.0,
       "page": 2
     },
     {
       "name": "Kion",
       "unit": "kg",
       "previous": 4.13,
-      "price": 4.13,
-      "tonnes": 7.0,
+      "price": 4.05,
+      "tonnes": 87.0,
       "page": 2
     },
     {
       "name": "Lechuga Americana",
       "unit": "docena",
-      "previous": 24.0,
-      "price": 19.25,
-      "tonnes": 148.0,
+      "previous": 19.25,
+      "price": 19.5,
+      "tonnes": 83.0,
       "page": 2
     },
     {
       "name": "Lechuga Criolla Seda",
       "unit": "docena",
-      "previous": 19.0,
-      "price": 19.5,
-      "tonnes": null,
+      "previous": 19.25,
+      "price": 19.25,
+      "tonnes": 10.0,
       "page": 2
     },
     {
       "name": "Lechuga Romana Hidroponica",
       "unit": "docena",
-      "previous": 19.25,
-      "price": 17.25,
+      "previous": 17.25,
+      "price": 17.5,
       "tonnes": null,
       "page": 2
     },
     {
       "name": "Limon Sutil Bolsa",
       "unit": "bolsa",
-      "previous": 70.0,
-      "price": 75.0,
-      "tonnes": 534.0,
+      "previous": 76.25,
+      "price": 70.0,
+      "tonnes": 944.0,
       "page": 2
     },
     {
       "name": "Limon Sutil Cajon",
       "unit": "cajón",
-      "previous": 50.0,
-      "price": 53.75,
-      "tonnes": 316.0,
+      "previous": 56.25,
+      "price": 51.25,
+      "tonnes": 102.0,
       "page": 2
     },
     {
       "name": "Maiz Marlo/Coronta De Maiz",
       "unit": "kg",
       "previous": 22.75,
-      "price": 22.75,
+      "price": 21.25,
       "tonnes": null,
       "page": 2
     },
     {
       "name": "Maiz Morado",
       "unit": "kg",
-      "previous": 6.13,
-      "price": 6.83,
-      "tonnes": 42.0,
+      "previous": 6.7,
+      "price": 6.93,
+      "tonnes": 64.0,
       "page": 2
     },
     {
       "name": "Manzana Cte/Para Agua",
       "unit": "kg",
-      "previous": 2.3,
+      "previous": 3.3,
       "price": 3.3,
-      "tonnes": 91.0,
+      "tonnes": 2.0,
       "page": 2
     },
     {
       "name": "Maracuya",
       "unit": "kg",
-      "previous": 2.75,
-      "price": 2.3,
-      "tonnes": 254.0,
+      "previous": 2.38,
+      "price": 3.05,
+      "tonnes": 53.0,
       "page": 2
     },
     {
       "name": "Nabo",
       "unit": "atado",
       "previous": 5.38,
-      "price": 5.25,
-      "tonnes": 12.0,
+      "price": 5.5,
+      "tonnes": null,
       "page": 2
     },
     {
       "name": "Olluco Largo",
       "unit": "kg",
-      "previous": 3.83,
-      "price": 3.85,
-      "tonnes": 156.0,
+      "previous": 3.9,
+      "price": 3.98,
+      "tonnes": 23.0,
       "page": 2
     },
     {
       "name": "Pacchoy",
       "unit": "docena",
-      "previous": 45.0,
+      "previous": 46.25,
       "price": 45.0,
-      "tonnes": 2.0,
+      "tonnes": 1.0,
       "page": 2
     },
     {
       "name": "Pallar Verde Serrucho",
       "unit": "kg",
-      "previous": 3.98,
-      "price": 3.93,
+      "previous": 3.68,
+      "price": 3.88,
       "tonnes": null,
       "page": 2
     },
     {
       "name": "Papa Amarilla",
       "unit": "kg",
-      "previous": 4.2,
-      "price": 5.25,
-      "tonnes": 53.0,
+      "previous": 5.15,
+      "price": 5.38,
+      "tonnes": null,
       "page": 2
     },
     {
       "name": "Papa Blanca",
       "unit": "kg",
-      "previous": 2.88,
-      "price": 3.58,
-      "tonnes": 1695.0,
+      "previous": 3.53,
+      "price": 3.63,
+      "tonnes": 631.0,
       "page": 2
     },
     {
       "name": "Papa Canchan 2/",
       "unit": "kg",
-      "previous": 4.15,
-      "price": 5.43,
-      "tonnes": 23.0,
+      "previous": 5.48,
+      "price": 5.58,
+      "tonnes": null,
       "page": 2
     },
     {
       "name": "Papa Color",
       "unit": "kg",
-      "previous": 4.08,
-      "price": 4.93,
-      "tonnes": 11.0,
+      "previous": 5.18,
+      "price": 5.25,
+      "tonnes": 30.0,
       "page": 2
     },
     {
       "name": "Papa Huamantanga",
       "unit": "kg",
-      "previous": 2.73,
-      "price": 3.43,
+      "previous": 3.23,
+      "price": 3.15,
       "tonnes": null,
       "page": 2
     },
     {
       "name": "Papa Huayro",
       "unit": "kg",
-      "previous": 3.43,
-      "price": 3.93,
+      "previous": 3.93,
+      "price": 4.4,
       "tonnes": null,
-      "page": 3
+      "page": 2
     },
     {
       "name": "Papa Negra Andina",
       "unit": "kg",
-      "previous": 2.55,
-      "price": 3.1,
+      "previous": 3.33,
+      "price": 3.23,
       "tonnes": null,
-      "page": 3
+      "page": 2
     },
     {
       "name": "Papa Peruanita",
       "unit": "kg",
-      "previous": 3.43,
-      "price": 3.9,
+      "previous": 3.95,
+      "price": 4.43,
       "tonnes": null,
-      "page": 3
+      "page": 2
     },
     {
       "name": "Papa Unica 2/",
       "unit": "kg",
-      "previous": 4.0,
-      "price": 4.43,
-      "tonnes": 133.0,
-      "page": 3
+      "previous": 4.88,
+      "price": 4.93,
+      "tonnes": 29.0,
+      "page": 2
     },
     {
       "name": "Papa Yungay 1/",
       "unit": "kg",
-      "previous": 2.88,
-      "price": 3.58,
-      "tonnes": 180.0,
+      "previous": 3.53,
+      "price": 3.63,
+      "tonnes": 20.0,
       "page": 3
     },
     {
       "name": "Pepinillo",
       "unit": "docena",
       "previous": 9.0,
-      "price": 9.0,
-      "tonnes": 233.0,
+      "price": 8.75,
+      "tonnes": 159.0,
       "page": 3
     },
     {
@@ -499,87 +499,87 @@
       "unit": "atado",
       "previous": 3.88,
       "price": 3.75,
-      "tonnes": 20.0,
+      "tonnes": 16.0,
       "page": 3
     },
     {
       "name": "Pimiento Morron",
       "unit": "cajón",
-      "previous": 63.75,
-      "price": 55.0,
-      "tonnes": 48.0,
+      "previous": 57.5,
+      "price": 36.25,
+      "tonnes": 61.0,
       "page": 3
     },
     {
       "name": "Poro",
       "unit": "atado",
-      "previous": 11.25,
+      "previous": 11.0,
       "price": 11.25,
-      "tonnes": 21.0,
+      "tonnes": 3.0,
       "page": 3
     },
     {
       "name": "Rabanito",
       "unit": "atado",
-      "previous": 5.5,
-      "price": 5.38,
-      "tonnes": 8.0,
+      "previous": 5.38,
+      "price": 5.5,
+      "tonnes": 2.0,
       "page": 3
     },
     {
       "name": "Tomate",
       "unit": "cajón chico",
-      "previous": 95.0,
-      "price": 95.0,
-      "tonnes": 350.0,
+      "previous": 97.5,
+      "price": 90.0,
+      "tonnes": 115.0,
       "page": 3
     },
     {
       "name": "Vainita Americana",
       "unit": "kg",
-      "previous": 4.65,
-      "price": 5.7,
-      "tonnes": 20.0,
+      "previous": 4.33,
+      "price": 5.2,
+      "tonnes": 7.0,
       "page": 3
     },
     {
       "name": "Yuca Amarilla",
       "unit": "kg",
-      "previous": 1.88,
+      "previous": 1.7,
       "price": 1.73,
-      "tonnes": 213.0,
+      "tonnes": 142.0,
       "page": 3
     },
     {
       "name": "Zanahoria",
       "unit": "saco chico",
-      "previous": 197.5,
-      "price": 235.0,
-      "tonnes": 248.0,
+      "previous": 185.0,
+      "price": 195.0,
+      "tonnes": 179.0,
       "page": 3
     },
     {
       "name": "Zapallo Italiano",
       "unit": "docena",
-      "previous": 17.75,
-      "price": 17.5,
-      "tonnes": 16.0,
+      "previous": 17.5,
+      "price": 17.25,
+      "tonnes": 10.0,
       "page": 3
     },
     {
       "name": "Zapallo Loche",
       "unit": "unidad",
-      "previous": 18.25,
-      "price": 18.0,
+      "previous": 18.0,
+      "price": 18.25,
       "tonnes": null,
       "page": 3
     },
     {
       "name": "Zapallo Macre",
       "unit": "kg",
-      "previous": 2.98,
-      "price": 2.98,
-      "tonnes": 163.0,
+      "previous": 3.05,
+      "price": 3.08,
+      "tonnes": 93.0,
       "page": 3
     }
   ]
