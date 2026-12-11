@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-10T09:58:13.732502+00:00",
+  "checkedAt": "2026-12-11T11:10:08.540858+00:00",
   "prices": {
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "source": "PRODUCE · OGEIEE",
     "priceType": "Promedio mayorista",
     "unit": "kg",
-    "url": "https://www.producempresarial.pe/wp-content/uploads/2026/11/Reporte-Abastecimiento-Mercados-Pesqueros_30.11.26.pdf",
-    "sha256": "8260e2709c448bd4465e3161b4fd9108f7f0be73135ee6f0850d30533e1fb06b",
+    "url": "https://www.producempresarial.pe/wp-content/uploads/2026/12/07122026.pdf",
+    "sha256": "3a8c2f7d693a0c523e71cfc1e1e37549ccc3cdb5dd2546061c3efeb5e2fce422",
     "products": [
       {
         "id": "lima-callao|Pota",
@@ -15,22 +15,10 @@
         "market": "lima-callao",
         "unit": "kg",
         "price": 4.1,
-        "previous": 4.4,
-        "date": "2026-11-30",
-        "previousDate": "2026-11-29",
-        "url": "https://www.producempresarial.pe/wp-content/uploads/2026/11/Reporte-Abastecimiento-Mercados-Pesqueros_30.11.26.pdf",
-        "page": 1
-      },
-      {
-        "id": "lima-callao|Merluza",
-        "name": "Merluza",
-        "market": "lima-callao",
-        "unit": "kg",
-        "price": 8.9,
-        "previous": 7.9,
-        "date": "2026-11-30",
-        "previousDate": "2026-11-29",
-        "url": "https://www.producempresarial.pe/wp-content/uploads/2026/11/Reporte-Abastecimiento-Mercados-Pesqueros_30.11.26.pdf",
+        "previous": 4.0,
+        "date": "2026-12-07",
+        "previousDate": "2026-12-06",
+        "url": "https://www.producempresarial.pe/wp-content/uploads/2026/12/07122026.pdf",
         "page": 1
       },
       {
@@ -38,35 +26,11 @@
         "name": "Perico",
         "market": "lima-callao",
         "unit": "kg",
-        "price": 20.5,
-        "previous": 20.5,
-        "date": "2026-11-30",
-        "previousDate": "2026-11-29",
-        "url": "https://www.producempresarial.pe/wp-content/uploads/2026/11/Reporte-Abastecimiento-Mercados-Pesqueros_30.11.26.pdf",
-        "page": 1
-      },
-      {
-        "id": "lima-callao|Machete",
-        "name": "Machete",
-        "market": "lima-callao",
-        "unit": "kg",
-        "price": 5.5,
-        "previous": 5.6,
-        "date": "2026-11-30",
-        "previousDate": "2026-11-29",
-        "url": "https://www.producempresarial.pe/wp-content/uploads/2026/11/Reporte-Abastecimiento-Mercados-Pesqueros_30.11.26.pdf",
-        "page": 1
-      },
-      {
-        "id": "lima-callao|Jurel",
-        "name": "Jurel",
-        "market": "lima-callao",
-        "unit": "kg",
-        "price": 10.0,
-        "previous": 9.0,
-        "date": "2026-11-30",
-        "previousDate": "2026-11-29",
-        "url": "https://www.producempresarial.pe/wp-content/uploads/2026/11/Reporte-Abastecimiento-Mercados-Pesqueros_30.11.26.pdf",
+        "price": 19.8,
+        "previous": 20.0,
+        "date": "2026-12-07",
+        "previousDate": "2026-12-06",
+        "url": "https://www.producempresarial.pe/wp-content/uploads/2026/12/07122026.pdf",
         "page": 1
       },
       {
@@ -75,10 +39,46 @@
         "market": "lima-callao",
         "unit": "kg",
         "price": 11.5,
-        "previous": 11.8,
-        "date": "2026-11-30",
-        "previousDate": "2026-11-29",
-        "url": "https://www.producempresarial.pe/wp-content/uploads/2026/11/Reporte-Abastecimiento-Mercados-Pesqueros_30.11.26.pdf",
+        "previous": 10.4,
+        "date": "2026-12-07",
+        "previousDate": "2026-12-06",
+        "url": "https://www.producempresarial.pe/wp-content/uploads/2026/12/07122026.pdf",
+        "page": 1
+      },
+      {
+        "id": "lima-callao|Merluza",
+        "name": "Merluza",
+        "market": "lima-callao",
+        "unit": "kg",
+        "price": 9.1,
+        "previous": 7.9,
+        "date": "2026-12-07",
+        "previousDate": "2026-12-06",
+        "url": "https://www.producempresarial.pe/wp-content/uploads/2026/12/07122026.pdf",
+        "page": 1
+      },
+      {
+        "id": "lima-callao|Bonito",
+        "name": "Bonito",
+        "market": "lima-callao",
+        "unit": "kg",
+        "price": 11.4,
+        "previous": 13.5,
+        "date": "2026-12-07",
+        "previousDate": "2026-12-06",
+        "url": "https://www.producempresarial.pe/wp-content/uploads/2026/12/07122026.pdf",
+        "page": 1
+      },
+      {
+        "id": "lima-callao|Jurel",
+        "name": "Jurel",
+        "market": "lima-callao",
+        "unit": "kg",
+        "price": 11.5,
+        "previous": 11.9,
+        "date": "2026-12-07",
+        "previousDate": "2026-12-06",
+        "url": "https://www.producempresarial.pe/wp-content/uploads/2026/12/07122026.pdf",
         "page": 1
       },
       {
@@ -86,23 +86,11 @@
         "name": "Pota",
         "market": "regiones",
         "unit": "kg",
-        "price": 4.6,
-        "previous": 4.7,
-        "date": "2026-11-30",
-        "previousDate": "2026-11-29",
-        "url": "https://www.producempresarial.pe/wp-content/uploads/2026/11/Reporte-Abastecimiento-Mercados-Pesqueros_30.11.26.pdf",
-        "page": 1
-      },
-      {
-        "id": "regiones|Tiburón Azul",
-        "name": "Tiburón Azul",
-        "market": "regiones",
-        "unit": "kg",
-        "price": 13.2,
-        "previous": 12.0,
-        "date": "2026-11-30",
-        "previousDate": "2026-11-29",
-        "url": "https://www.producempresarial.pe/wp-content/uploads/2026/11/Reporte-Abastecimiento-Mercados-Pesqueros_30.11.26.pdf",
+        "price": 6.2,
+        "previous": 5.6,
+        "date": "2026-12-07",
+        "previousDate": "2026-12-06",
+        "url": "https://www.producempresarial.pe/wp-content/uploads/2026/12/07122026.pdf",
         "page": 1
       },
       {
@@ -110,23 +98,35 @@
         "name": "Bonito",
         "market": "regiones",
         "unit": "kg",
-        "price": 13.6,
-        "previous": 13.8,
-        "date": "2026-11-30",
-        "previousDate": "2026-11-29",
-        "url": "https://www.producempresarial.pe/wp-content/uploads/2026/11/Reporte-Abastecimiento-Mercados-Pesqueros_30.11.26.pdf",
+        "price": 12.8,
+        "previous": 13.3,
+        "date": "2026-12-07",
+        "previousDate": "2026-12-06",
+        "url": "https://www.producempresarial.pe/wp-content/uploads/2026/12/07122026.pdf",
         "page": 1
       },
       {
-        "id": "regiones|Machete",
-        "name": "Machete",
+        "id": "regiones|Tiburón Azul",
+        "name": "Tiburón Azul",
         "market": "regiones",
         "unit": "kg",
-        "price": 2.8,
-        "previous": 2.8,
-        "date": "2026-11-30",
-        "previousDate": "2026-11-29",
-        "url": "https://www.producempresarial.pe/wp-content/uploads/2026/11/Reporte-Abastecimiento-Mercados-Pesqueros_30.11.26.pdf",
+        "price": 12.2,
+        "previous": 10.8,
+        "date": "2026-12-07",
+        "previousDate": "2026-12-06",
+        "url": "https://www.producempresarial.pe/wp-content/uploads/2026/12/07122026.pdf",
+        "page": 1
+      },
+      {
+        "id": "regiones|Perico",
+        "name": "Perico",
+        "market": "regiones",
+        "unit": "kg",
+        "price": 17.4,
+        "previous": 17.4,
+        "date": "2026-12-07",
+        "previousDate": "2026-12-06",
+        "url": "https://www.producempresarial.pe/wp-content/uploads/2026/12/07122026.pdf",
         "page": 1
       },
       {
@@ -134,27 +134,27 @@
         "name": "Lisa",
         "market": "regiones",
         "unit": "kg",
-        "price": 9.7,
-        "previous": 10.2,
-        "date": "2026-11-30",
-        "previousDate": "2026-11-29",
-        "url": "https://www.producempresarial.pe/wp-content/uploads/2026/11/Reporte-Abastecimiento-Mercados-Pesqueros_30.11.26.pdf",
+        "price": 10.1,
+        "previous": 10.9,
+        "date": "2026-12-07",
+        "previousDate": "2026-12-06",
+        "url": "https://www.producempresarial.pe/wp-content/uploads/2026/12/07122026.pdf",
         "page": 1
       },
       {
-        "id": "regiones|Merluza",
-        "name": "Merluza",
+        "id": "regiones|Jurel",
+        "name": "Jurel",
         "market": "regiones",
         "unit": "kg",
-        "price": 7.3,
-        "previous": 7.5,
-        "date": "2026-11-30",
-        "previousDate": "2026-11-29",
-        "url": "https://www.producempresarial.pe/wp-content/uploads/2026/11/Reporte-Abastecimiento-Mercados-Pesqueros_30.11.26.pdf",
+        "price": 9.8,
+        "previous": 13.5,
+        "date": "2026-12-07",
+        "previousDate": "2026-12-06",
+        "url": "https://www.producempresarial.pe/wp-content/uploads/2026/12/07122026.pdf",
         "page": 1
       }
     ],
-    "publicationURL": "https://www.producempresarial.pe/reporte-abastecimiento-diario-de-recursos-hidrobiologicos-mercados-mayoristas-pesqueros-30-11-2026/"
+    "publicationURL": "https://www.producempresarial.pe/reporte-abastecimiento-diario-de-recursos-hidrobiologicos-mercados-mayoristas-pesqueros-07-12-2026/"
   },
   "norms": [
     {
@@ -175,7 +175,7 @@
       "url": "https://www.gob.pe/institucion/produce/normas-legales/8547947-00313-2026-produce",
       "indexSummary": "Establecer la veda reproductiva del recurso choro (Aulacomya atra) en el litoral peruano desde el día siguiente de ...",
       "documentURL": "https://cdn.www.gob.pe/uploads/document/file/10551835/8547947-r-m-n-00313-2026-produce.pdf?v=1788365641",
-      "summaryCheckedAt": "2026-12-10T09:57:57.347603+00:00"
+      "summaryCheckedAt": "2026-12-11T11:09:52.112795+00:00"
     },
     {
       "id": "8546151-00307-2026-produce",
@@ -185,7 +185,7 @@
       "url": "https://www.gob.pe/institucion/produce/normas-legales/8546151-00307-2026-produce",
       "indexSummary": "Establecer la veda reproductiva del recurso \"bagre andino\" (Rhamdia quelen) en el tramo del río Pampas comprendido ...",
       "documentURL": "https://cdn.www.gob.pe/uploads/document/file/10549333/8546151-r-m-n-00307-2026-produce.pdf?v=1788358587",
-      "summaryCheckedAt": "2026-12-10T09:58:05.747881+00:00"
+      "summaryCheckedAt": "2026-12-11T11:10:00.463643+00:00"
     },
     {
       "id": "8500453-00285-2026-produce",
