@@ -2401,5 +2401,14 @@
     "expectedRows": 72,
     "retrievedAt": "2026-12-11T06:52:23.876851+00:00",
     "extractorVersion": "gmml-pdf-v2"
+  },
+  {
+    "date": "2026-12-11",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11106373/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-11-12-2026.pdf?v=1797004603",
+    "file": "gmml-2026-12-11.pdf",
+    "sha256": "736a99253ad0a1190be0f65bb0cca681d8127db5fc805f6bcba15d35b93a559e",
+    "expectedRows": 72,
+    "retrievedAt": "2026-12-12T06:50:27.200254+00:00",
+    "extractorVersion": "gmml-pdf-v2"
   }
 ]
