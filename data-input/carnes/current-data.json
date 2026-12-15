@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-13T06:02:14.287107+00:00",
-  "cutoff": "2026-12-11",
+  "checkedAt": "2026-12-15T12:08:46.500668+00:00",
+  "cutoff": "2026-12-14",
   "collectionURL": "https://www.gob.pe/institucion/midagri/colecciones/4-boletin-diario-de-comercializacion-y-precio-de-aves",
   "coverage": "Pollo, gallina y huevo de Lima Metropolitana y jurel y bonito de los terminales pesqueros de Villa María del Triunfo y Ventanilla, según el boletín diario de aves de MIDAGRI desde su formato de agosto de 2026. Solo días con boletín publicado; cada precio conserva su etapa (granja, mayorista o consumidor) y su mercado. Res y cerdo no tienen una fuente oficial diaria verificada.",
   "beefPork": "No se encontró una serie oficial diaria y verificable de precios de res y cerdo en soles por kg: el portal SISAP presentó un certificado TLS vencido y el INEI publica variaciones porcentuales, no precios.",
@@ -3718,6 +3718,62 @@
       "price": 7.4,
       "url": "https://cdn.www.gob.pe/uploads/document/file/11112470/8885873-boletin-de-abastecimiento-y-precios-de-aves-11-12-2026.pdf?v=1797027057",
       "sha256": "d1b97b8ab81e4c132a0c26a6a0e9e3a026892353abbce435328bebf61b36072b"
+    },
+    {
+      "series": "bonito",
+      "date": "2026-12-14",
+      "price": 10.5,
+      "url": "https://cdn.www.gob.pe/uploads/document/file/11122102/8885873-boletin-de-abastecimiento-y-precios-de-aves-14-12-2026.pdf?v=1797281700",
+      "sha256": "a18f7801ad595d937b8cf8bfdc6ee1a8cbeae0f6ada40468d5e8086e0909e1d5"
+    },
+    {
+      "series": "gallina-colorada",
+      "date": "2026-12-14",
+      "price": 6.2,
+      "url": "https://cdn.www.gob.pe/uploads/document/file/11122102/8885873-boletin-de-abastecimiento-y-precios-de-aves-14-12-2026.pdf?v=1797281700",
+      "sha256": "a18f7801ad595d937b8cf8bfdc6ee1a8cbeae0f6ada40468d5e8086e0909e1d5"
+    },
+    {
+      "series": "gallina-reproductora",
+      "date": "2026-12-14",
+      "price": 6.73,
+      "url": "https://cdn.www.gob.pe/uploads/document/file/11122102/8885873-boletin-de-abastecimiento-y-precios-de-aves-14-12-2026.pdf?v=1797281700",
+      "sha256": "a18f7801ad595d937b8cf8bfdc6ee1a8cbeae0f6ada40468d5e8086e0909e1d5"
+    },
+    {
+      "series": "huevo-rosado",
+      "date": "2026-12-14",
+      "price": 4.65,
+      "url": "https://cdn.www.gob.pe/uploads/document/file/11122102/8885873-boletin-de-abastecimiento-y-precios-de-aves-14-12-2026.pdf?v=1797281700",
+      "sha256": "a18f7801ad595d937b8cf8bfdc6ee1a8cbeae0f6ada40468d5e8086e0909e1d5"
+    },
+    {
+      "series": "jurel",
+      "date": "2026-12-14",
+      "price": 11.5,
+      "url": "https://cdn.www.gob.pe/uploads/document/file/11122102/8885873-boletin-de-abastecimiento-y-precios-de-aves-14-12-2026.pdf?v=1797281700",
+      "sha256": "a18f7801ad595d937b8cf8bfdc6ee1a8cbeae0f6ada40468d5e8086e0909e1d5"
+    },
+    {
+      "series": "pollo-consumidor",
+      "date": "2026-12-14",
+      "price": 11.57,
+      "url": "https://cdn.www.gob.pe/uploads/document/file/11122102/8885873-boletin-de-abastecimiento-y-precios-de-aves-14-12-2026.pdf?v=1797281700",
+      "sha256": "a18f7801ad595d937b8cf8bfdc6ee1a8cbeae0f6ada40468d5e8086e0909e1d5"
+    },
+    {
+      "series": "pollo-granja",
+      "date": "2026-12-14",
+      "price": 7.19,
+      "url": "https://cdn.www.gob.pe/uploads/document/file/11122102/8885873-boletin-de-abastecimiento-y-precios-de-aves-14-12-2026.pdf?v=1797281700",
+      "sha256": "a18f7801ad595d937b8cf8bfdc6ee1a8cbeae0f6ada40468d5e8086e0909e1d5"
+    },
+    {
+      "series": "pollo-mayorista",
+      "date": "2026-12-14",
+      "price": 7.4,
+      "url": "https://cdn.www.gob.pe/uploads/document/file/11122102/8885873-boletin-de-abastecimiento-y-precios-de-aves-14-12-2026.pdf?v=1797281700",
+      "sha256": "a18f7801ad595d937b8cf8bfdc6ee1a8cbeae0f6ada40468d5e8086e0909e1d5"
     }
   ]
 }
