@@ -607,5 +607,12 @@
     "sha256": "a18f7801ad595d937b8cf8bfdc6ee1a8cbeae0f6ada40468d5e8086e0909e1d5",
     "status": "importado",
     "rows": 8
+  },
+  {
+    "date": "2026-12-15",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11131533/8885873-boletin-de-abastecimiento-y-precios-de-aves-15-12-2026.pdf?v=1797366366",
+    "sha256": "67744105d8edd2df87a928d083b60423a5de98da89ac8a306426335ace1a58d9",
+    "status": "importado",
+    "rows": 6
   }
 ]
