@@ -2,654 +2,6 @@
   {
     "name": "Acelga",
     "unit": "atado",
-    "price": 4.33,
-    "page": 1,
-    "date": "2025-12-22",
-    "url": "https://cdn.www.gob.pe/uploads/document/file/9187971/7456609-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-22-12-2025.pdf?v=1767197501",
-    "sha256": "c040bcdfa8bd6de04f662c38ffc9a8a051828909e7b4d7b7c24dbf49fb11af0a"
-  },
-  {
-    "name": "Aji Amarillo Seco",
-    "unit": "kg",
-    "price": 13.63,
-    "page": 1,
-    "date": "2025-12-22",
-    "url": "https://cdn.www.gob.pe/uploads/document/file/9187971/7456609-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-22-12-2025.pdf?v=1767197501",
-    "sha256": "c040bcdfa8bd6de04f662c38ffc9a8a051828909e7b4d7b7c24dbf49fb11af0a"
-  },
-  {
-    "name": "Aji Escabeche",
-    "unit": "kg",
-    "price": 8.0,
-    "page": 1,
-    "date": "2025-12-22",
-    "url": "https://cdn.www.gob.pe/uploads/document/file/9187971/7456609-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-22-12-2025.pdf?v=1767197501",
-    "sha256": "c040bcdfa8bd6de04f662c38ffc9a8a051828909e7b4d7b7c24dbf49fb11af0a"
-  },
-  {
-    "name": "Aji Montaña",
-    "unit": "kg",
-    "price": 4.5,
-    "page": 1,
-    "date": "2025-12-22",
-    "url": "https://cdn.www.gob.pe/uploads/document/file/9187971/7456609-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-22-12-2025.pdf?v=1767197501",
-    "sha256": "c040bcdfa8bd6de04f662c38ffc9a8a051828909e7b4d7b7c24dbf49fb11af0a"
-  },
-  {
-    "name": "Aji Panca",
-    "unit": "kg",
-    "price": 16.25,
-    "page": 1,
-    "date": "2025-12-22",
-    "url": "https://cdn.www.gob.pe/uploads/document/file/9187971/7456609-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-22-12-2025.pdf?v=1767197501",
-    "sha256": "c040bcdfa8bd6de04f662c38ffc9a8a051828909e7b4d7b7c24dbf49fb11af0a"
-  },
-  {
-    "name": "Aji Paprika",
-    "unit": "kg",
-    "price": 13.75,
-    "page": 1,
-    "date": "2025-12-22",
-    "url": "https://cdn.www.gob.pe/uploads/document/file/9187971/7456609-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-22-12-2025.pdf?v=1767197501",
-    "sha256": "c040bcdfa8bd6de04f662c38ffc9a8a051828909e7b4d7b7c24dbf49fb11af0a"
-  },
-  {
-    "name": "Aji Rocoto",
-    "unit": "cajón",
-    "price": 31.25,
-    "page": 1,
-    "date": "2025-12-22",
-    "url": "https://cdn.www.gob.pe/uploads/document/file/9187971/7456609-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-22-12-2025.pdf?v=1767197501",
-    "sha256": "c040bcdfa8bd6de04f662c38ffc9a8a051828909e7b4d7b7c24dbf49fb11af0a"
-  },
-  {
-    "name": "Ajo Criollo O Napuri",
-    "unit": "kg",
-    "price": 4.63,
-    "page": 1,
-    "date": "2025-12-22",
-    "url": "https://cdn.www.gob.pe/uploads/document/file/9187971/7456609-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-22-12-2025.pdf?v=1767197501",
-    "sha256": "c040bcdfa8bd6de04f662c38ffc9a8a051828909e7b4d7b7c24dbf49fb11af0a"
-  },
-  {
-    "name": "Ajo Morado",
-    "unit": "kg",
-    "price": 6.75,
-    "page": 1,
-    "date": "2025-12-22",
-    "url": "https://cdn.www.gob.pe/uploads/document/file/9187971/7456609-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-22-12-2025.pdf?v=1767197501",
-    "sha256": "c040bcdfa8bd6de04f662c38ffc9a8a051828909e7b4d7b7c24dbf49fb11af0a"
-  },
-  {
-    "name": "Albahaca",
-    "unit": "atado",
-    "price": 5.0,
-    "page": 1,
-    "date": "2025-12-22",
-    "url": "https://cdn.www.gob.pe/uploads/document/file/9187971/7456609-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-22-12-2025.pdf?v=1767197501",
-    "sha256": "c040bcdfa8bd6de04f662c38ffc9a8a051828909e7b4d7b7c24dbf49fb11af0a"
-  },
-  {
-    "name": "Alcachofa",
-    "unit": "docena",
-    "price": 23.25,
-    "page": 1,
-    "date": "2025-12-22",
-    "url": "https://cdn.www.gob.pe/uploads/document/file/9187971/7456609-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-22-12-2025.pdf?v=1767197501",
-    "sha256": "c040bcdfa8bd6de04f662c38ffc9a8a051828909e7b4d7b7c24dbf49fb11af0a"
-  },
-  {
-    "name": "Apio",
-    "unit": "atado",
-    "price": 9.5,
-    "page": 1,
-    "date": "2025-12-22",
-    "url": "https://cdn.www.gob.pe/uploads/document/file/9187971/7456609-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-22-12-2025.pdf?v=1767197501",
-    "sha256": "c040bcdfa8bd6de04f662c38ffc9a8a051828909e7b4d7b7c24dbf49fb11af0a"
-  },
-  {
-    "name": "Arveja Verde Americana",
-    "unit": "kg",
-    "price": 4.25,
-    "page": 1,
-    "date": "2025-12-22",
-    "url": "https://cdn.www.gob.pe/uploads/document/file/9187971/7456609-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-22-12-2025.pdf?v=1767197501",
-    "sha256": "c040bcdfa8bd6de04f662c38ffc9a8a051828909e7b4d7b7c24dbf49fb11af0a"
-  },
-  {
-    "name": "Arveja Verde Blanca Serrana",
-    "unit": "kg",
-    "price": 2.38,
-    "page": 1,
-    "date": "2025-12-22",
-    "url": "https://cdn.www.gob.pe/uploads/document/file/9187971/7456609-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-22-12-2025.pdf?v=1767197501",
-    "sha256": "c040bcdfa8bd6de04f662c38ffc9a8a051828909e7b4d7b7c24dbf49fb11af0a"
-  },
-  {
-    "name": "Berenjena",
-    "unit": "docena",
-    "price": 17.5,
-    "page": 1,
-    "date": "2025-12-22",
-    "url": "https://cdn.www.gob.pe/uploads/document/file/9187971/7456609-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-22-12-2025.pdf?v=1767197501",
-    "sha256": "c040bcdfa8bd6de04f662c38ffc9a8a051828909e7b4d7b7c24dbf49fb11af0a"
-  },
-  {
-    "name": "Beterraga",
-    "unit": "atado",
-    "price": 1.2,
-    "page": 1,
-    "date": "2025-12-22",
-    "url": "https://cdn.www.gob.pe/uploads/document/file/9187971/7456609-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-22-12-2025.pdf?v=1767197501",
-    "sha256": "c040bcdfa8bd6de04f662c38ffc9a8a051828909e7b4d7b7c24dbf49fb11af0a"
-  },
-  {
-    "name": "Brocoli",
-    "unit": "kg",
-    "price": 2.88,
-    "page": 1,
-    "date": "2025-12-22",
-    "url": "https://cdn.www.gob.pe/uploads/document/file/9187971/7456609-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-22-12-2025.pdf?v=1767197501",
-    "sha256": "c040bcdfa8bd6de04f662c38ffc9a8a051828909e7b4d7b7c24dbf49fb11af0a"
-  },
-  {
-    "name": "Caigua (Selva)",
-    "unit": "cajón",
-    "price": 43.25,
-    "page": 1,
-    "date": "2025-12-22",
-    "url": "https://cdn.www.gob.pe/uploads/document/file/9187971/7456609-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-22-12-2025.pdf?v=1767197501",
-    "sha256": "c040bcdfa8bd6de04f662c38ffc9a8a051828909e7b4d7b7c24dbf49fb11af0a"
-  },
-  {
-    "name": "Camote Amarillo",
-    "unit": "kg",
-    "price": 1.14,
-    "page": 1,
-    "date": "2025-12-22",
-    "url": "https://cdn.www.gob.pe/uploads/document/file/9187971/7456609-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-22-12-2025.pdf?v=1767197501",
-    "sha256": "c040bcdfa8bd6de04f662c38ffc9a8a051828909e7b4d7b7c24dbf49fb11af0a"
-  },
-  {
-    "name": "Camote Morado",
-    "unit": "kg",
-    "price": 2.18,
-    "page": 1,
-    "date": "2025-12-22",
-    "url": "https://cdn.www.gob.pe/uploads/document/file/9187971/7456609-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-22-12-2025.pdf?v=1767197501",
-    "sha256": "c040bcdfa8bd6de04f662c38ffc9a8a051828909e7b4d7b7c24dbf49fb11af0a"
-  },
-  {
-    "name": "Cebolla Cabeza Blanca",
-    "unit": "kg",
-    "price": 1.33,
-    "page": 1,
-    "date": "2025-12-22",
-    "url": "https://cdn.www.gob.pe/uploads/document/file/9187971/7456609-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-22-12-2025.pdf?v=1767197501",
-    "sha256": "c040bcdfa8bd6de04f662c38ffc9a8a051828909e7b4d7b7c24dbf49fb11af0a"
-  },
-  {
-    "name": "Cebolla Cabeza Roja",
-    "unit": "kg",
-    "price": 1.35,
-    "page": 1,
-    "date": "2025-12-22",
-    "url": "https://cdn.www.gob.pe/uploads/document/file/9187971/7456609-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-22-12-2025.pdf?v=1767197501",
-    "sha256": "c040bcdfa8bd6de04f662c38ffc9a8a051828909e7b4d7b7c24dbf49fb11af0a"
-  },
-  {
-    "name": "Cebolla China",
-    "unit": "atado grande",
-    "price": 6.75,
-    "page": 1,
-    "date": "2025-12-22",
-    "url": "https://cdn.www.gob.pe/uploads/document/file/9187971/7456609-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-22-12-2025.pdf?v=1767197501",
-    "sha256": "c040bcdfa8bd6de04f662c38ffc9a8a051828909e7b4d7b7c24dbf49fb11af0a"
-  },
-  {
-    "name": "Choclo (Tipo Cusco)",
-    "unit": "ciento",
-    "price": 157.5,
-    "page": 1,
-    "date": "2025-12-22",
-    "url": "https://cdn.www.gob.pe/uploads/document/file/9187971/7456609-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-22-12-2025.pdf?v=1767197501",
-    "sha256": "c040bcdfa8bd6de04f662c38ffc9a8a051828909e7b4d7b7c24dbf49fb11af0a"
-  },
-  {
-    "name": "Col China/Longapa",
-    "unit": "docena",
-    "price": 65.0,
-    "page": 1,
-    "date": "2025-12-22",
-    "url": "https://cdn.www.gob.pe/uploads/document/file/9187971/7456609-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-22-12-2025.pdf?v=1767197501",
-    "sha256": "c040bcdfa8bd6de04f662c38ffc9a8a051828909e7b4d7b7c24dbf49fb11af0a"
-  },
-  {
-    "name": "Col Corazon",
-    "unit": "docena",
-    "price": 28.75,
-    "page": 1,
-    "date": "2025-12-22",
-    "url": "https://cdn.www.gob.pe/uploads/document/file/9187971/7456609-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-22-12-2025.pdf?v=1767197501",
-    "sha256": "c040bcdfa8bd6de04f662c38ffc9a8a051828909e7b4d7b7c24dbf49fb11af0a"
-  },
-  {
-    "name": "Coliflor",
-    "unit": "docena",
-    "price": 32.5,
-    "page": 1,
-    "date": "2025-12-22",
-    "url": "https://cdn.www.gob.pe/uploads/document/file/9187971/7456609-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-22-12-2025.pdf?v=1767197501",
-    "sha256": "c040bcdfa8bd6de04f662c38ffc9a8a051828909e7b4d7b7c24dbf49fb11af0a"
-  },
-  {
-    "name": "Culantro",
-    "unit": "atado",
-    "price": 2.5,
-    "page": 1,
-    "date": "2025-12-22",
-    "url": "https://cdn.www.gob.pe/uploads/document/file/9187971/7456609-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-22-12-2025.pdf?v=1767197501",
-    "sha256": "c040bcdfa8bd6de04f662c38ffc9a8a051828909e7b4d7b7c24dbf49fb11af0a"
-  },
-  {
-    "name": "Esparrago",
-    "unit": "paquete",
-    "price": 3.5,
-    "page": 1,
-    "date": "2025-12-22",
-    "url": "https://cdn.www.gob.pe/uploads/document/file/9187971/7456609-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-22-12-2025.pdf?v=1767197501",
-    "sha256": "c040bcdfa8bd6de04f662c38ffc9a8a051828909e7b4d7b7c24dbf49fb11af0a"
-  },
-  {
-    "name": "Espinaca",
-    "unit": "kg",
-    "price": 1.63,
-    "page": 1,
-    "date": "2025-12-22",
-    "url": "https://cdn.www.gob.pe/uploads/document/file/9187971/7456609-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-22-12-2025.pdf?v=1767197501",
-    "sha256": "c040bcdfa8bd6de04f662c38ffc9a8a051828909e7b4d7b7c24dbf49fb11af0a"
-  },
-  {
-    "name": "Frejolito Chino",
-    "unit": "kg",
-    "price": 2.5,
-    "page": 1,
-    "date": "2025-12-22",
-    "url": "https://cdn.www.gob.pe/uploads/document/file/9187971/7456609-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-22-12-2025.pdf?v=1767197501",
-    "sha256": "c040bcdfa8bd6de04f662c38ffc9a8a051828909e7b4d7b7c24dbf49fb11af0a"
-  },
-  {
-    "name": "Frijol Verde Canario",
-    "unit": "kg",
-    "price": 2.3,
-    "page": 1,
-    "date": "2025-12-22",
-    "url": "https://cdn.www.gob.pe/uploads/document/file/9187971/7456609-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-22-12-2025.pdf?v=1767197501",
-    "sha256": "c040bcdfa8bd6de04f662c38ffc9a8a051828909e7b4d7b7c24dbf49fb11af0a"
-  },
-  {
-    "name": "Haba Verde Serrana",
-    "unit": "kg",
-    "price": 1.7,
-    "page": 1,
-    "date": "2025-12-22",
-    "url": "https://cdn.www.gob.pe/uploads/document/file/9187971/7456609-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-22-12-2025.pdf?v=1767197501",
-    "sha256": "c040bcdfa8bd6de04f662c38ffc9a8a051828909e7b4d7b7c24dbf49fb11af0a"
-  },
-  {
-    "name": "Hierba Buena",
-    "unit": "atado",
-    "price": 1.33,
-    "page": 1,
-    "date": "2025-12-22",
-    "url": "https://cdn.www.gob.pe/uploads/document/file/9187971/7456609-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-22-12-2025.pdf?v=1767197501",
-    "sha256": "c040bcdfa8bd6de04f662c38ffc9a8a051828909e7b4d7b7c24dbf49fb11af0a"
-  },
-  {
-    "name": "Holantau/Organica",
-    "unit": "kg",
-    "price": 7.38,
-    "page": 1,
-    "date": "2025-12-22",
-    "url": "https://cdn.www.gob.pe/uploads/document/file/9187971/7456609-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-22-12-2025.pdf?v=1767197501",
-    "sha256": "c040bcdfa8bd6de04f662c38ffc9a8a051828909e7b4d7b7c24dbf49fb11af0a"
-  },
-  {
-    "name": "Huacatay",
-    "unit": "atado",
-    "price": 2.5,
-    "page": 1,
-    "date": "2025-12-22",
-    "url": "https://cdn.www.gob.pe/uploads/document/file/9187971/7456609-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-22-12-2025.pdf?v=1767197501",
-    "sha256": "c040bcdfa8bd6de04f662c38ffc9a8a051828909e7b4d7b7c24dbf49fb11af0a"
-  },
-  {
-    "name": "Kion",
-    "unit": "kg",
-    "price": 3.95,
-    "page": 1,
-    "date": "2025-12-22",
-    "url": "https://cdn.www.gob.pe/uploads/document/file/9187971/7456609-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-22-12-2025.pdf?v=1767197501",
-    "sha256": "c040bcdfa8bd6de04f662c38ffc9a8a051828909e7b4d7b7c24dbf49fb11af0a"
-  },
-  {
-    "name": "Lechuga Americana",
-    "unit": "docena",
-    "price": 7.25,
-    "page": 1,
-    "date": "2025-12-22",
-    "url": "https://cdn.www.gob.pe/uploads/document/file/9187971/7456609-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-22-12-2025.pdf?v=1767197501",
-    "sha256": "c040bcdfa8bd6de04f662c38ffc9a8a051828909e7b4d7b7c24dbf49fb11af0a"
-  },
-  {
-    "name": "Lechuga Criolla Seda",
-    "unit": "docena",
-    "price": 8.5,
-    "page": 1,
-    "date": "2025-12-22",
-    "url": "https://cdn.www.gob.pe/uploads/document/file/9187971/7456609-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-22-12-2025.pdf?v=1767197501",
-    "sha256": "c040bcdfa8bd6de04f662c38ffc9a8a051828909e7b4d7b7c24dbf49fb11af0a"
-  },
-  {
-    "name": "Lechuga Romana Hidroponica",
-    "unit": "docena",
-    "price": 7.75,
-    "page": 1,
-    "date": "2025-12-22",
-    "url": "https://cdn.www.gob.pe/uploads/document/file/9187971/7456609-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-22-12-2025.pdf?v=1767197501",
-    "sha256": "c040bcdfa8bd6de04f662c38ffc9a8a051828909e7b4d7b7c24dbf49fb11af0a"
-  },
-  {
-    "name": "Limon Sutil Bolsa",
-    "unit": "bolsa",
-    "price": 56.25,
-    "page": 1,
-    "date": "2025-12-22",
-    "url": "https://cdn.www.gob.pe/uploads/document/file/9187971/7456609-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-22-12-2025.pdf?v=1767197501",
-    "sha256": "c040bcdfa8bd6de04f662c38ffc9a8a051828909e7b4d7b7c24dbf49fb11af0a"
-  },
-  {
-    "name": "Limon Sutil Cajon",
-    "unit": "cajón",
-    "price": 37.5,
-    "page": 1,
-    "date": "2025-12-22",
-    "url": "https://cdn.www.gob.pe/uploads/document/file/9187971/7456609-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-22-12-2025.pdf?v=1767197501",
-    "sha256": "c040bcdfa8bd6de04f662c38ffc9a8a051828909e7b4d7b7c24dbf49fb11af0a"
-  },
-  {
-    "name": "Maiz Marlo/Coronta De Maiz",
-    "unit": "kg",
-    "price": 13.25,
-    "page": 1,
-    "date": "2025-12-22",
-    "url": "https://cdn.www.gob.pe/uploads/document/file/9187971/7456609-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-22-12-2025.pdf?v=1767197501",
-    "sha256": "c040bcdfa8bd6de04f662c38ffc9a8a051828909e7b4d7b7c24dbf49fb11af0a"
-  },
-  {
-    "name": "Maiz Morado",
-    "unit": "kg",
-    "price": 3.25,
-    "page": 1,
-    "date": "2025-12-22",
-    "url": "https://cdn.www.gob.pe/uploads/document/file/9187971/7456609-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-22-12-2025.pdf?v=1767197501",
-    "sha256": "c040bcdfa8bd6de04f662c38ffc9a8a051828909e7b4d7b7c24dbf49fb11af0a"
-  },
-  {
-    "name": "Manzana Cte/Para Agua",
-    "unit": "kg",
-    "price": 2.78,
-    "page": 1,
-    "date": "2025-12-22",
-    "url": "https://cdn.www.gob.pe/uploads/document/file/9187971/7456609-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-22-12-2025.pdf?v=1767197501",
-    "sha256": "c040bcdfa8bd6de04f662c38ffc9a8a051828909e7b4d7b7c24dbf49fb11af0a"
-  },
-  {
-    "name": "Maracuya",
-    "unit": "kg",
-    "price": 6.0,
-    "page": 1,
-    "date": "2025-12-22",
-    "url": "https://cdn.www.gob.pe/uploads/document/file/9187971/7456609-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-22-12-2025.pdf?v=1767197501",
-    "sha256": "c040bcdfa8bd6de04f662c38ffc9a8a051828909e7b4d7b7c24dbf49fb11af0a"
-  },
-  {
-    "name": "Nabo",
-    "unit": "atado",
-    "price": 2.75,
-    "page": 1,
-    "date": "2025-12-22",
-    "url": "https://cdn.www.gob.pe/uploads/document/file/9187971/7456609-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-22-12-2025.pdf?v=1767197501",
-    "sha256": "c040bcdfa8bd6de04f662c38ffc9a8a051828909e7b4d7b7c24dbf49fb11af0a"
-  },
-  {
-    "name": "Olluco Largo",
-    "unit": "kg",
-    "price": 1.83,
-    "page": 1,
-    "date": "2025-12-22",
-    "url": "https://cdn.www.gob.pe/uploads/document/file/9187971/7456609-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-22-12-2025.pdf?v=1767197501",
-    "sha256": "c040bcdfa8bd6de04f662c38ffc9a8a051828909e7b4d7b7c24dbf49fb11af0a"
-  },
-  {
-    "name": "Pacchoy",
-    "unit": "docena",
-    "price": 56.25,
-    "page": 1,
-    "date": "2025-12-22",
-    "url": "https://cdn.www.gob.pe/uploads/document/file/9187971/7456609-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-22-12-2025.pdf?v=1767197501",
-    "sha256": "c040bcdfa8bd6de04f662c38ffc9a8a051828909e7b4d7b7c24dbf49fb11af0a"
-  },
-  {
-    "name": "Pallar Verde Serrucho",
-    "unit": "kg",
-    "price": 2.6,
-    "page": 1,
-    "date": "2025-12-22",
-    "url": "https://cdn.www.gob.pe/uploads/document/file/9187971/7456609-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-22-12-2025.pdf?v=1767197501",
-    "sha256": "c040bcdfa8bd6de04f662c38ffc9a8a051828909e7b4d7b7c24dbf49fb11af0a"
-  },
-  {
-    "name": "Papa Amarilla",
-    "unit": "kg",
-    "price": 2.95,
-    "page": 1,
-    "date": "2025-12-22",
-    "url": "https://cdn.www.gob.pe/uploads/document/file/9187971/7456609-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-22-12-2025.pdf?v=1767197501",
-    "sha256": "c040bcdfa8bd6de04f662c38ffc9a8a051828909e7b4d7b7c24dbf49fb11af0a"
-  },
-  {
-    "name": "Papa Blanca",
-    "unit": "kg",
-    "price": 0.69,
-    "page": 2,
-    "date": "2025-12-22",
-    "url": "https://cdn.www.gob.pe/uploads/document/file/9187971/7456609-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-22-12-2025.pdf?v=1767197501",
-    "sha256": "c040bcdfa8bd6de04f662c38ffc9a8a051828909e7b4d7b7c24dbf49fb11af0a"
-  },
-  {
-    "name": "Papa Canchan 2/",
-    "unit": "kg",
-    "price": 1.33,
-    "page": 2,
-    "date": "2025-12-22",
-    "url": "https://cdn.www.gob.pe/uploads/document/file/9187971/7456609-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-22-12-2025.pdf?v=1767197501",
-    "sha256": "c040bcdfa8bd6de04f662c38ffc9a8a051828909e7b4d7b7c24dbf49fb11af0a"
-  },
-  {
-    "name": "Papa Color",
-    "unit": "kg",
-    "price": 1.02,
-    "page": 2,
-    "date": "2025-12-22",
-    "url": "https://cdn.www.gob.pe/uploads/document/file/9187971/7456609-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-22-12-2025.pdf?v=1767197501",
-    "sha256": "c040bcdfa8bd6de04f662c38ffc9a8a051828909e7b4d7b7c24dbf49fb11af0a"
-  },
-  {
-    "name": "Papa Huamantanga",
-    "unit": "kg",
-    "price": 2.08,
-    "page": 2,
-    "date": "2025-12-22",
-    "url": "https://cdn.www.gob.pe/uploads/document/file/9187971/7456609-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-22-12-2025.pdf?v=1767197501",
-    "sha256": "c040bcdfa8bd6de04f662c38ffc9a8a051828909e7b4d7b7c24dbf49fb11af0a"
-  },
-  {
-    "name": "Papa Huayro",
-    "unit": "kg",
-    "price": 2.68,
-    "page": 2,
-    "date": "2025-12-22",
-    "url": "https://cdn.www.gob.pe/uploads/document/file/9187971/7456609-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-22-12-2025.pdf?v=1767197501",
-    "sha256": "c040bcdfa8bd6de04f662c38ffc9a8a051828909e7b4d7b7c24dbf49fb11af0a"
-  },
-  {
-    "name": "Papa Negra Andina",
-    "unit": "kg",
-    "price": 1.03,
-    "page": 2,
-    "date": "2025-12-22",
-    "url": "https://cdn.www.gob.pe/uploads/document/file/9187971/7456609-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-22-12-2025.pdf?v=1767197501",
-    "sha256": "c040bcdfa8bd6de04f662c38ffc9a8a051828909e7b4d7b7c24dbf49fb11af0a"
-  },
-  {
-    "name": "Papa Peruanita",
-    "unit": "kg",
-    "price": 2.43,
-    "page": 2,
-    "date": "2025-12-22",
-    "url": "https://cdn.www.gob.pe/uploads/document/file/9187971/7456609-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-22-12-2025.pdf?v=1767197501",
-    "sha256": "c040bcdfa8bd6de04f662c38ffc9a8a051828909e7b4d7b7c24dbf49fb11af0a"
-  },
-  {
-    "name": "Papa Unica 2/",
-    "unit": "kg",
-    "price": 0.7,
-    "page": 2,
-    "date": "2025-12-22",
-    "url": "https://cdn.www.gob.pe/uploads/document/file/9187971/7456609-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-22-12-2025.pdf?v=1767197501",
-    "sha256": "c040bcdfa8bd6de04f662c38ffc9a8a051828909e7b4d7b7c24dbf49fb11af0a"
-  },
-  {
-    "name": "Papa Yungay 1/",
-    "unit": "kg",
-    "price": 0.69,
-    "page": 2,
-    "date": "2025-12-22",
-    "url": "https://cdn.www.gob.pe/uploads/document/file/9187971/7456609-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-22-12-2025.pdf?v=1767197501",
-    "sha256": "c040bcdfa8bd6de04f662c38ffc9a8a051828909e7b4d7b7c24dbf49fb11af0a"
-  },
-  {
-    "name": "Pepinillo",
-    "unit": "docena",
-    "price": 6.5,
-    "page": 2,
-    "date": "2025-12-22",
-    "url": "https://cdn.www.gob.pe/uploads/document/file/9187971/7456609-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-22-12-2025.pdf?v=1767197501",
-    "sha256": "c040bcdfa8bd6de04f662c38ffc9a8a051828909e7b4d7b7c24dbf49fb11af0a"
-  },
-  {
-    "name": "Perejil",
-    "unit": "atado",
-    "price": 2.33,
-    "page": 2,
-    "date": "2025-12-22",
-    "url": "https://cdn.www.gob.pe/uploads/document/file/9187971/7456609-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-22-12-2025.pdf?v=1767197501",
-    "sha256": "c040bcdfa8bd6de04f662c38ffc9a8a051828909e7b4d7b7c24dbf49fb11af0a"
-  },
-  {
-    "name": "Pimiento Morron",
-    "unit": "cajón",
-    "price": 43.75,
-    "page": 2,
-    "date": "2025-12-22",
-    "url": "https://cdn.www.gob.pe/uploads/document/file/9187971/7456609-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-22-12-2025.pdf?v=1767197501",
-    "sha256": "c040bcdfa8bd6de04f662c38ffc9a8a051828909e7b4d7b7c24dbf49fb11af0a"
-  },
-  {
-    "name": "Poro",
-    "unit": "atado",
-    "price": 6.38,
-    "page": 2,
-    "date": "2025-12-22",
-    "url": "https://cdn.www.gob.pe/uploads/document/file/9187971/7456609-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-22-12-2025.pdf?v=1767197501",
-    "sha256": "c040bcdfa8bd6de04f662c38ffc9a8a051828909e7b4d7b7c24dbf49fb11af0a"
-  },
-  {
-    "name": "Rabanito",
-    "unit": "atado",
-    "price": 4.5,
-    "page": 2,
-    "date": "2025-12-22",
-    "url": "https://cdn.www.gob.pe/uploads/document/file/9187971/7456609-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-22-12-2025.pdf?v=1767197501",
-    "sha256": "c040bcdfa8bd6de04f662c38ffc9a8a051828909e7b4d7b7c24dbf49fb11af0a"
-  },
-  {
-    "name": "Tomate",
-    "unit": "cajón chico",
-    "price": 65.0,
-    "page": 2,
-    "date": "2025-12-22",
-    "url": "https://cdn.www.gob.pe/uploads/document/file/9187971/7456609-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-22-12-2025.pdf?v=1767197501",
-    "sha256": "c040bcdfa8bd6de04f662c38ffc9a8a051828909e7b4d7b7c24dbf49fb11af0a"
-  },
-  {
-    "name": "Vainita Americana",
-    "unit": "kg",
-    "price": 1.83,
-    "page": 2,
-    "date": "2025-12-22",
-    "url": "https://cdn.www.gob.pe/uploads/document/file/9187971/7456609-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-22-12-2025.pdf?v=1767197501",
-    "sha256": "c040bcdfa8bd6de04f662c38ffc9a8a051828909e7b4d7b7c24dbf49fb11af0a"
-  },
-  {
-    "name": "Yuca Amarilla",
-    "unit": "kg",
-    "price": 2.55,
-    "page": 2,
-    "date": "2025-12-22",
-    "url": "https://cdn.www.gob.pe/uploads/document/file/9187971/7456609-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-22-12-2025.pdf?v=1767197501",
-    "sha256": "c040bcdfa8bd6de04f662c38ffc9a8a051828909e7b4d7b7c24dbf49fb11af0a"
-  },
-  {
-    "name": "Zanahoria",
-    "unit": "saco chico",
-    "price": 75.0,
-    "page": 2,
-    "date": "2025-12-22",
-    "url": "https://cdn.www.gob.pe/uploads/document/file/9187971/7456609-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-22-12-2025.pdf?v=1767197501",
-    "sha256": "c040bcdfa8bd6de04f662c38ffc9a8a051828909e7b4d7b7c24dbf49fb11af0a"
-  },
-  {
-    "name": "Zapallo Italiano",
-    "unit": "docena",
-    "price": 15.5,
-    "page": 2,
-    "date": "2025-12-22",
-    "url": "https://cdn.www.gob.pe/uploads/document/file/9187971/7456609-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-22-12-2025.pdf?v=1767197501",
-    "sha256": "c040bcdfa8bd6de04f662c38ffc9a8a051828909e7b4d7b7c24dbf49fb11af0a"
-  },
-  {
-    "name": "Zapallo Loche",
-    "unit": "unidad",
-    "price": 14.5,
-    "page": 2,
-    "date": "2025-12-22",
-    "url": "https://cdn.www.gob.pe/uploads/document/file/9187971/7456609-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-22-12-2025.pdf?v=1767197501",
-    "sha256": "c040bcdfa8bd6de04f662c38ffc9a8a051828909e7b4d7b7c24dbf49fb11af0a"
-  },
-  {
-    "name": "Zapallo Macre",
-    "unit": "kg",
-    "price": 1.88,
-    "page": 2,
-    "date": "2025-12-22",
-    "url": "https://cdn.www.gob.pe/uploads/document/file/9187971/7456609-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-22-12-2025.pdf?v=1767197501",
-    "sha256": "c040bcdfa8bd6de04f662c38ffc9a8a051828909e7b4d7b7c24dbf49fb11af0a"
-  },
-  {
-    "name": "Acelga",
-    "unit": "atado",
     "price": 4.18,
     "page": 1,
     "date": "2025-12-23",
@@ -155518,5 +154870,653 @@
     "date": "2026-12-16",
     "url": "https://cdn.www.gob.pe/uploads/document/file/11139519/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-16-12-2026.pdf?v=1797452360",
     "sha256": "3d50c54fbceff0ec634c8a38d4b4a5a428f1766599f49264efe5b406023d9245"
+  },
+  {
+    "name": "Acelga",
+    "unit": "atado",
+    "price": 6.38,
+    "page": 2,
+    "date": "2026-12-17",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11143844/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-17-12-2026.pdf?v=1797520400",
+    "sha256": "104949bfeb89f053b79a67910ff1767375723a5443295efbf27be6573d2c3c38"
+  },
+  {
+    "name": "Aji Amarillo Seco",
+    "unit": "kg",
+    "price": 14.38,
+    "page": 2,
+    "date": "2026-12-17",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11143844/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-17-12-2026.pdf?v=1797520400",
+    "sha256": "104949bfeb89f053b79a67910ff1767375723a5443295efbf27be6573d2c3c38"
+  },
+  {
+    "name": "Aji Escabeche",
+    "unit": "kg",
+    "price": 5.13,
+    "page": 2,
+    "date": "2026-12-17",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11143844/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-17-12-2026.pdf?v=1797520400",
+    "sha256": "104949bfeb89f053b79a67910ff1767375723a5443295efbf27be6573d2c3c38"
+  },
+  {
+    "name": "Aji Montaña",
+    "unit": "kg",
+    "price": 3.13,
+    "page": 2,
+    "date": "2026-12-17",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11143844/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-17-12-2026.pdf?v=1797520400",
+    "sha256": "104949bfeb89f053b79a67910ff1767375723a5443295efbf27be6573d2c3c38"
+  },
+  {
+    "name": "Aji Panca",
+    "unit": "kg",
+    "price": 16.5,
+    "page": 2,
+    "date": "2026-12-17",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11143844/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-17-12-2026.pdf?v=1797520400",
+    "sha256": "104949bfeb89f053b79a67910ff1767375723a5443295efbf27be6573d2c3c38"
+  },
+  {
+    "name": "Aji Paprika",
+    "unit": "kg",
+    "price": 17.63,
+    "page": 2,
+    "date": "2026-12-17",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11143844/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-17-12-2026.pdf?v=1797520400",
+    "sha256": "104949bfeb89f053b79a67910ff1767375723a5443295efbf27be6573d2c3c38"
+  },
+  {
+    "name": "Aji Rocoto",
+    "unit": "cajón",
+    "price": 35.0,
+    "page": 2,
+    "date": "2026-12-17",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11143844/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-17-12-2026.pdf?v=1797520400",
+    "sha256": "104949bfeb89f053b79a67910ff1767375723a5443295efbf27be6573d2c3c38"
+  },
+  {
+    "name": "Ajo Criollo O Napuri",
+    "unit": "kg",
+    "price": 7.38,
+    "page": 2,
+    "date": "2026-12-17",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11143844/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-17-12-2026.pdf?v=1797520400",
+    "sha256": "104949bfeb89f053b79a67910ff1767375723a5443295efbf27be6573d2c3c38"
+  },
+  {
+    "name": "Ajo Morado",
+    "unit": "kg",
+    "price": 9.38,
+    "page": 2,
+    "date": "2026-12-17",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11143844/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-17-12-2026.pdf?v=1797520400",
+    "sha256": "104949bfeb89f053b79a67910ff1767375723a5443295efbf27be6573d2c3c38"
+  },
+  {
+    "name": "Albahaca",
+    "unit": "atado",
+    "price": 3.0,
+    "page": 2,
+    "date": "2026-12-17",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11143844/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-17-12-2026.pdf?v=1797520400",
+    "sha256": "104949bfeb89f053b79a67910ff1767375723a5443295efbf27be6573d2c3c38"
+  },
+  {
+    "name": "Alcachofa",
+    "unit": "docena",
+    "price": 23.25,
+    "page": 2,
+    "date": "2026-12-17",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11143844/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-17-12-2026.pdf?v=1797520400",
+    "sha256": "104949bfeb89f053b79a67910ff1767375723a5443295efbf27be6573d2c3c38"
+  },
+  {
+    "name": "Apio",
+    "unit": "atado",
+    "price": 21.5,
+    "page": 2,
+    "date": "2026-12-17",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11143844/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-17-12-2026.pdf?v=1797520400",
+    "sha256": "104949bfeb89f053b79a67910ff1767375723a5443295efbf27be6573d2c3c38"
+  },
+  {
+    "name": "Arveja Verde Americana",
+    "unit": "kg",
+    "price": 5.88,
+    "page": 2,
+    "date": "2026-12-17",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11143844/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-17-12-2026.pdf?v=1797520400",
+    "sha256": "104949bfeb89f053b79a67910ff1767375723a5443295efbf27be6573d2c3c38"
+  },
+  {
+    "name": "Arveja Verde Blanca Serrana",
+    "unit": "kg",
+    "price": 4.0,
+    "page": 2,
+    "date": "2026-12-17",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11143844/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-17-12-2026.pdf?v=1797520400",
+    "sha256": "104949bfeb89f053b79a67910ff1767375723a5443295efbf27be6573d2c3c38"
+  },
+  {
+    "name": "Berenjena",
+    "unit": "docena",
+    "price": 22.25,
+    "page": 2,
+    "date": "2026-12-17",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11143844/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-17-12-2026.pdf?v=1797520400",
+    "sha256": "104949bfeb89f053b79a67910ff1767375723a5443295efbf27be6573d2c3c38"
+  },
+  {
+    "name": "Beterraga",
+    "unit": "atado",
+    "price": 3.2,
+    "page": 2,
+    "date": "2026-12-17",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11143844/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-17-12-2026.pdf?v=1797520400",
+    "sha256": "104949bfeb89f053b79a67910ff1767375723a5443295efbf27be6573d2c3c38"
+  },
+  {
+    "name": "Brocoli",
+    "unit": "kg",
+    "price": 4.25,
+    "page": 2,
+    "date": "2026-12-17",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11143844/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-17-12-2026.pdf?v=1797520400",
+    "sha256": "104949bfeb89f053b79a67910ff1767375723a5443295efbf27be6573d2c3c38"
+  },
+  {
+    "name": "Caigua (Selva)",
+    "unit": "cajón",
+    "price": 53.75,
+    "page": 2,
+    "date": "2026-12-17",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11143844/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-17-12-2026.pdf?v=1797520400",
+    "sha256": "104949bfeb89f053b79a67910ff1767375723a5443295efbf27be6573d2c3c38"
+  },
+  {
+    "name": "Camote Amarillo",
+    "unit": "kg",
+    "price": 1.05,
+    "page": 2,
+    "date": "2026-12-17",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11143844/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-17-12-2026.pdf?v=1797520400",
+    "sha256": "104949bfeb89f053b79a67910ff1767375723a5443295efbf27be6573d2c3c38"
+  },
+  {
+    "name": "Camote Morado",
+    "unit": "kg",
+    "price": 2.33,
+    "page": 2,
+    "date": "2026-12-17",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11143844/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-17-12-2026.pdf?v=1797520400",
+    "sha256": "104949bfeb89f053b79a67910ff1767375723a5443295efbf27be6573d2c3c38"
+  },
+  {
+    "name": "Cebolla Cabeza Blanca",
+    "unit": "kg",
+    "price": 3.23,
+    "page": 2,
+    "date": "2026-12-17",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11143844/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-17-12-2026.pdf?v=1797520400",
+    "sha256": "104949bfeb89f053b79a67910ff1767375723a5443295efbf27be6573d2c3c38"
+  },
+  {
+    "name": "Cebolla Cabeza Roja",
+    "unit": "kg",
+    "price": 3.45,
+    "page": 2,
+    "date": "2026-12-17",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11143844/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-17-12-2026.pdf?v=1797520400",
+    "sha256": "104949bfeb89f053b79a67910ff1767375723a5443295efbf27be6573d2c3c38"
+  },
+  {
+    "name": "Cebolla China",
+    "unit": "atado grande",
+    "price": 7.38,
+    "page": 2,
+    "date": "2026-12-17",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11143844/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-17-12-2026.pdf?v=1797520400",
+    "sha256": "104949bfeb89f053b79a67910ff1767375723a5443295efbf27be6573d2c3c38"
+  },
+  {
+    "name": "Choclo (Tipo Cusco)",
+    "unit": "ciento",
+    "price": 145.0,
+    "page": 2,
+    "date": "2026-12-17",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11143844/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-17-12-2026.pdf?v=1797520400",
+    "sha256": "104949bfeb89f053b79a67910ff1767375723a5443295efbf27be6573d2c3c38"
+  },
+  {
+    "name": "Col China/Longapa",
+    "unit": "docena",
+    "price": 103.75,
+    "page": 2,
+    "date": "2026-12-17",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11143844/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-17-12-2026.pdf?v=1797520400",
+    "sha256": "104949bfeb89f053b79a67910ff1767375723a5443295efbf27be6573d2c3c38"
+  },
+  {
+    "name": "Col Corazon",
+    "unit": "docena",
+    "price": 50.0,
+    "page": 2,
+    "date": "2026-12-17",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11143844/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-17-12-2026.pdf?v=1797520400",
+    "sha256": "104949bfeb89f053b79a67910ff1767375723a5443295efbf27be6573d2c3c38"
+  },
+  {
+    "name": "Coliflor",
+    "unit": "docena",
+    "price": 50.0,
+    "page": 2,
+    "date": "2026-12-17",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11143844/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-17-12-2026.pdf?v=1797520400",
+    "sha256": "104949bfeb89f053b79a67910ff1767375723a5443295efbf27be6573d2c3c38"
+  },
+  {
+    "name": "Culantro",
+    "unit": "atado",
+    "price": 7.63,
+    "page": 2,
+    "date": "2026-12-17",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11143844/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-17-12-2026.pdf?v=1797520400",
+    "sha256": "104949bfeb89f053b79a67910ff1767375723a5443295efbf27be6573d2c3c38"
+  },
+  {
+    "name": "Esparrago",
+    "unit": "paquete",
+    "price": 3.5,
+    "page": 2,
+    "date": "2026-12-17",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11143844/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-17-12-2026.pdf?v=1797520400",
+    "sha256": "104949bfeb89f053b79a67910ff1767375723a5443295efbf27be6573d2c3c38"
+  },
+  {
+    "name": "Espinaca",
+    "unit": "kg",
+    "price": 3.13,
+    "page": 2,
+    "date": "2026-12-17",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11143844/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-17-12-2026.pdf?v=1797520400",
+    "sha256": "104949bfeb89f053b79a67910ff1767375723a5443295efbf27be6573d2c3c38"
+  },
+  {
+    "name": "Frejolito Chino",
+    "unit": "kg",
+    "price": 2.5,
+    "page": 2,
+    "date": "2026-12-17",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11143844/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-17-12-2026.pdf?v=1797520400",
+    "sha256": "104949bfeb89f053b79a67910ff1767375723a5443295efbf27be6573d2c3c38"
+  },
+  {
+    "name": "Frijol Verde Canario",
+    "unit": "kg",
+    "price": 7.63,
+    "page": 2,
+    "date": "2026-12-17",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11143844/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-17-12-2026.pdf?v=1797520400",
+    "sha256": "104949bfeb89f053b79a67910ff1767375723a5443295efbf27be6573d2c3c38"
+  },
+  {
+    "name": "Haba Verde Serrana",
+    "unit": "kg",
+    "price": 2.83,
+    "page": 2,
+    "date": "2026-12-17",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11143844/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-17-12-2026.pdf?v=1797520400",
+    "sha256": "104949bfeb89f053b79a67910ff1767375723a5443295efbf27be6573d2c3c38"
+  },
+  {
+    "name": "Hierba Buena",
+    "unit": "atado",
+    "price": 2.33,
+    "page": 2,
+    "date": "2026-12-17",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11143844/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-17-12-2026.pdf?v=1797520400",
+    "sha256": "104949bfeb89f053b79a67910ff1767375723a5443295efbf27be6573d2c3c38"
+  },
+  {
+    "name": "Holantau/Organica",
+    "unit": "kg",
+    "price": 8.75,
+    "page": 2,
+    "date": "2026-12-17",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11143844/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-17-12-2026.pdf?v=1797520400",
+    "sha256": "104949bfeb89f053b79a67910ff1767375723a5443295efbf27be6573d2c3c38"
+  },
+  {
+    "name": "Huacatay",
+    "unit": "atado",
+    "price": 5.38,
+    "page": 2,
+    "date": "2026-12-17",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11143844/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-17-12-2026.pdf?v=1797520400",
+    "sha256": "104949bfeb89f053b79a67910ff1767375723a5443295efbf27be6573d2c3c38"
+  },
+  {
+    "name": "Kion",
+    "unit": "kg",
+    "price": 3.95,
+    "page": 2,
+    "date": "2026-12-17",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11143844/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-17-12-2026.pdf?v=1797520400",
+    "sha256": "104949bfeb89f053b79a67910ff1767375723a5443295efbf27be6573d2c3c38"
+  },
+  {
+    "name": "Lechuga Americana",
+    "unit": "docena",
+    "price": 19.5,
+    "page": 2,
+    "date": "2026-12-17",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11143844/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-17-12-2026.pdf?v=1797520400",
+    "sha256": "104949bfeb89f053b79a67910ff1767375723a5443295efbf27be6573d2c3c38"
+  },
+  {
+    "name": "Lechuga Criolla Seda",
+    "unit": "docena",
+    "price": 19.0,
+    "page": 2,
+    "date": "2026-12-17",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11143844/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-17-12-2026.pdf?v=1797520400",
+    "sha256": "104949bfeb89f053b79a67910ff1767375723a5443295efbf27be6573d2c3c38"
+  },
+  {
+    "name": "Lechuga Romana Hidroponica",
+    "unit": "docena",
+    "price": 17.5,
+    "page": 2,
+    "date": "2026-12-17",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11143844/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-17-12-2026.pdf?v=1797520400",
+    "sha256": "104949bfeb89f053b79a67910ff1767375723a5443295efbf27be6573d2c3c38"
+  },
+  {
+    "name": "Limon Sutil Bolsa",
+    "unit": "bolsa",
+    "price": 65.0,
+    "page": 2,
+    "date": "2026-12-17",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11143844/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-17-12-2026.pdf?v=1797520400",
+    "sha256": "104949bfeb89f053b79a67910ff1767375723a5443295efbf27be6573d2c3c38"
+  },
+  {
+    "name": "Limon Sutil Cajon",
+    "unit": "cajón",
+    "price": 45.0,
+    "page": 2,
+    "date": "2026-12-17",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11143844/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-17-12-2026.pdf?v=1797520400",
+    "sha256": "104949bfeb89f053b79a67910ff1767375723a5443295efbf27be6573d2c3c38"
+  },
+  {
+    "name": "Maiz Marlo/Coronta De Maiz",
+    "unit": "kg",
+    "price": 22.25,
+    "page": 2,
+    "date": "2026-12-17",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11143844/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-17-12-2026.pdf?v=1797520400",
+    "sha256": "104949bfeb89f053b79a67910ff1767375723a5443295efbf27be6573d2c3c38"
+  },
+  {
+    "name": "Maiz Morado",
+    "unit": "kg",
+    "price": 6.7,
+    "page": 2,
+    "date": "2026-12-17",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11143844/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-17-12-2026.pdf?v=1797520400",
+    "sha256": "104949bfeb89f053b79a67910ff1767375723a5443295efbf27be6573d2c3c38"
+  },
+  {
+    "name": "Manzana Cte/Para Agua",
+    "unit": "kg",
+    "price": 3.3,
+    "page": 2,
+    "date": "2026-12-17",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11143844/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-17-12-2026.pdf?v=1797520400",
+    "sha256": "104949bfeb89f053b79a67910ff1767375723a5443295efbf27be6573d2c3c38"
+  },
+  {
+    "name": "Maracuya",
+    "unit": "kg",
+    "price": 2.73,
+    "page": 2,
+    "date": "2026-12-17",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11143844/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-17-12-2026.pdf?v=1797520400",
+    "sha256": "104949bfeb89f053b79a67910ff1767375723a5443295efbf27be6573d2c3c38"
+  },
+  {
+    "name": "Nabo",
+    "unit": "atado",
+    "price": 5.63,
+    "page": 2,
+    "date": "2026-12-17",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11143844/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-17-12-2026.pdf?v=1797520400",
+    "sha256": "104949bfeb89f053b79a67910ff1767375723a5443295efbf27be6573d2c3c38"
+  },
+  {
+    "name": "Olluco Largo",
+    "unit": "kg",
+    "price": 4.1,
+    "page": 2,
+    "date": "2026-12-17",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11143844/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-17-12-2026.pdf?v=1797520400",
+    "sha256": "104949bfeb89f053b79a67910ff1767375723a5443295efbf27be6573d2c3c38"
+  },
+  {
+    "name": "Pacchoy",
+    "unit": "docena",
+    "price": 53.75,
+    "page": 2,
+    "date": "2026-12-17",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11143844/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-17-12-2026.pdf?v=1797520400",
+    "sha256": "104949bfeb89f053b79a67910ff1767375723a5443295efbf27be6573d2c3c38"
+  },
+  {
+    "name": "Pallar Verde Serrucho",
+    "unit": "kg",
+    "price": 3.83,
+    "page": 2,
+    "date": "2026-12-17",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11143844/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-17-12-2026.pdf?v=1797520400",
+    "sha256": "104949bfeb89f053b79a67910ff1767375723a5443295efbf27be6573d2c3c38"
+  },
+  {
+    "name": "Papa Amarilla",
+    "unit": "kg",
+    "price": 4.4,
+    "page": 2,
+    "date": "2026-12-17",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11143844/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-17-12-2026.pdf?v=1797520400",
+    "sha256": "104949bfeb89f053b79a67910ff1767375723a5443295efbf27be6573d2c3c38"
+  },
+  {
+    "name": "Papa Blanca",
+    "unit": "kg",
+    "price": 2.68,
+    "page": 2,
+    "date": "2026-12-17",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11143844/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-17-12-2026.pdf?v=1797520400",
+    "sha256": "104949bfeb89f053b79a67910ff1767375723a5443295efbf27be6573d2c3c38"
+  },
+  {
+    "name": "Papa Canchan 2/",
+    "unit": "kg",
+    "price": 5.05,
+    "page": 2,
+    "date": "2026-12-17",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11143844/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-17-12-2026.pdf?v=1797520400",
+    "sha256": "104949bfeb89f053b79a67910ff1767375723a5443295efbf27be6573d2c3c38"
+  },
+  {
+    "name": "Papa Color",
+    "unit": "kg",
+    "price": 4.98,
+    "page": 2,
+    "date": "2026-12-17",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11143844/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-17-12-2026.pdf?v=1797520400",
+    "sha256": "104949bfeb89f053b79a67910ff1767375723a5443295efbf27be6573d2c3c38"
+  },
+  {
+    "name": "Papa Huamantanga",
+    "unit": "kg",
+    "price": 3.43,
+    "page": 2,
+    "date": "2026-12-17",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11143844/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-17-12-2026.pdf?v=1797520400",
+    "sha256": "104949bfeb89f053b79a67910ff1767375723a5443295efbf27be6573d2c3c38"
+  },
+  {
+    "name": "Papa Huayro",
+    "unit": "kg",
+    "price": 3.88,
+    "page": 3,
+    "date": "2026-12-17",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11143844/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-17-12-2026.pdf?v=1797520400",
+    "sha256": "104949bfeb89f053b79a67910ff1767375723a5443295efbf27be6573d2c3c38"
+  },
+  {
+    "name": "Papa Negra Andina",
+    "unit": "kg",
+    "price": 2.88,
+    "page": 3,
+    "date": "2026-12-17",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11143844/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-17-12-2026.pdf?v=1797520400",
+    "sha256": "104949bfeb89f053b79a67910ff1767375723a5443295efbf27be6573d2c3c38"
+  },
+  {
+    "name": "Papa Peruanita",
+    "unit": "kg",
+    "price": 3.9,
+    "page": 3,
+    "date": "2026-12-17",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11143844/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-17-12-2026.pdf?v=1797520400",
+    "sha256": "104949bfeb89f053b79a67910ff1767375723a5443295efbf27be6573d2c3c38"
+  },
+  {
+    "name": "Papa Unica 2/",
+    "unit": "kg",
+    "price": 4.9,
+    "page": 3,
+    "date": "2026-12-17",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11143844/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-17-12-2026.pdf?v=1797520400",
+    "sha256": "104949bfeb89f053b79a67910ff1767375723a5443295efbf27be6573d2c3c38"
+  },
+  {
+    "name": "Papa Yungay 1/",
+    "unit": "kg",
+    "price": 2.68,
+    "page": 3,
+    "date": "2026-12-17",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11143844/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-17-12-2026.pdf?v=1797520400",
+    "sha256": "104949bfeb89f053b79a67910ff1767375723a5443295efbf27be6573d2c3c38"
+  },
+  {
+    "name": "Pepinillo",
+    "unit": "docena",
+    "price": 12.25,
+    "page": 3,
+    "date": "2026-12-17",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11143844/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-17-12-2026.pdf?v=1797520400",
+    "sha256": "104949bfeb89f053b79a67910ff1767375723a5443295efbf27be6573d2c3c38"
+  },
+  {
+    "name": "Perejil",
+    "unit": "atado",
+    "price": 3.75,
+    "page": 3,
+    "date": "2026-12-17",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11143844/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-17-12-2026.pdf?v=1797520400",
+    "sha256": "104949bfeb89f053b79a67910ff1767375723a5443295efbf27be6573d2c3c38"
+  },
+  {
+    "name": "Pimiento Morron",
+    "unit": "cajón",
+    "price": 45.0,
+    "page": 3,
+    "date": "2026-12-17",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11143844/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-17-12-2026.pdf?v=1797520400",
+    "sha256": "104949bfeb89f053b79a67910ff1767375723a5443295efbf27be6573d2c3c38"
+  },
+  {
+    "name": "Poro",
+    "unit": "atado",
+    "price": 13.25,
+    "page": 3,
+    "date": "2026-12-17",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11143844/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-17-12-2026.pdf?v=1797520400",
+    "sha256": "104949bfeb89f053b79a67910ff1767375723a5443295efbf27be6573d2c3c38"
+  },
+  {
+    "name": "Rabanito",
+    "unit": "atado",
+    "price": 5.63,
+    "page": 3,
+    "date": "2026-12-17",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11143844/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-17-12-2026.pdf?v=1797520400",
+    "sha256": "104949bfeb89f053b79a67910ff1767375723a5443295efbf27be6573d2c3c38"
+  },
+  {
+    "name": "Tomate",
+    "unit": "cajón chico",
+    "price": 95.0,
+    "page": 3,
+    "date": "2026-12-17",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11143844/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-17-12-2026.pdf?v=1797520400",
+    "sha256": "104949bfeb89f053b79a67910ff1767375723a5443295efbf27be6573d2c3c38"
+  },
+  {
+    "name": "Vainita Americana",
+    "unit": "kg",
+    "price": 5.0,
+    "page": 3,
+    "date": "2026-12-17",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11143844/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-17-12-2026.pdf?v=1797520400",
+    "sha256": "104949bfeb89f053b79a67910ff1767375723a5443295efbf27be6573d2c3c38"
+  },
+  {
+    "name": "Yuca Amarilla",
+    "unit": "kg",
+    "price": 1.63,
+    "page": 3,
+    "date": "2026-12-17",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11143844/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-17-12-2026.pdf?v=1797520400",
+    "sha256": "104949bfeb89f053b79a67910ff1767375723a5443295efbf27be6573d2c3c38"
+  },
+  {
+    "name": "Zanahoria",
+    "unit": "saco chico",
+    "price": 97.5,
+    "page": 3,
+    "date": "2026-12-17",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11143844/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-17-12-2026.pdf?v=1797520400",
+    "sha256": "104949bfeb89f053b79a67910ff1767375723a5443295efbf27be6573d2c3c38"
+  },
+  {
+    "name": "Zapallo Italiano",
+    "unit": "docena",
+    "price": 20.0,
+    "page": 3,
+    "date": "2026-12-17",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11143844/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-17-12-2026.pdf?v=1797520400",
+    "sha256": "104949bfeb89f053b79a67910ff1767375723a5443295efbf27be6573d2c3c38"
+  },
+  {
+    "name": "Zapallo Loche",
+    "unit": "unidad",
+    "price": 18.25,
+    "page": 3,
+    "date": "2026-12-17",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11143844/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-17-12-2026.pdf?v=1797520400",
+    "sha256": "104949bfeb89f053b79a67910ff1767375723a5443295efbf27be6573d2c3c38"
+  },
+  {
+    "name": "Zapallo Macre",
+    "unit": "kg",
+    "price": 3.18,
+    "page": 3,
+    "date": "2026-12-17",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11143844/8885675-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima-17-12-2026.pdf?v=1797520400",
+    "sha256": "104949bfeb89f053b79a67910ff1767375723a5443295efbf27be6573d2c3c38"
   }
 ]
