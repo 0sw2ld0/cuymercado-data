@@ -132,8 +132,14 @@
       "reviewedAt": "2026-10-30T05:53:51.165656+00:00"
     }
   ],
-  "checkedAt": "2026-12-19T01:21:07.352375+00:00",
+  "checkedAt": "2026-12-20T01:01:49.857575+00:00",
   "news": [
+    {
+      "id": "1490307",
+      "title": "Navidad Segura: Minsa enseña cómo identificar panetones y bebidas aptas para celebrar sin riesgos",
+      "publishedDate": "2026-12-19",
+      "url": "https://www.gob.pe/institucion/minsa/noticias/1490307-navidad-segura-minsa-ensena-como-identificar-panetones-y-bebidas-aptas-para-celebrar-sin-riesgos"
+    },
     {
       "id": "1471037",
       "title": "Minsa ordena el retiro inmediato de agua de mesa “Manantial Adonai” por contaminación y riesgo para la salud",
@@ -150,15 +156,15 @@
   "monitoredSources": [
     {
       "url": "https://www.gob.pe/institucion/minsa/noticias?filter%5Bterms%5D=alerta",
-      "sha256": "e378e1bb4360f89665cb85896dd32067180f51796b906b13a253bfcb2b3ceb35"
+      "sha256": "d6b69133e063f02553f638fde6cbf69a06210f432544c27d6f49085518fcd96f"
     },
     {
       "url": "https://www.gob.pe/institucion/minsa/noticias?filter%5Bterms%5D=retiro",
-      "sha256": "6763dc2ca7226bd53d9eeb022b378f1e1d9da0bf6d5017ee17d50e4791474027"
+      "sha256": "fd359cbac9282e87ce2b7bdc2b12f7b476ec545d17356f35da2a5c481c8861e7"
     },
     {
       "url": "https://www.gob.pe/institucion/minsa/noticias?filter%5Bterms%5D=digesa",
-      "sha256": "f639d2d7f4dbd0c2c1a23098b3afc7023207e45dcab6b17c11279c2200b2d854"
+      "sha256": "7d5a1e6e9cd749ed9f555e24fdb9c0c1d8d852b07ee7b8946c28285bdf412119"
     }
   ]
 }
