@@ -132,7 +132,7 @@
       "reviewedAt": "2026-10-30T05:53:51.165656+00:00"
     }
   ],
-  "checkedAt": "2026-12-20T01:01:49.857575+00:00",
+  "checkedAt": "2026-12-21T01:17:55.011920+00:00",
   "news": [
     {
       "id": "1490307",
@@ -156,15 +156,15 @@
   "monitoredSources": [
     {
       "url": "https://www.gob.pe/institucion/minsa/noticias?filter%5Bterms%5D=alerta",
-      "sha256": "d6b69133e063f02553f638fde6cbf69a06210f432544c27d6f49085518fcd96f"
+      "sha256": "d3a443b037c9d15a4a946771eb0c4c754fc9be72fffaa697f5b2de4d2d1f2d53"
     },
     {
       "url": "https://www.gob.pe/institucion/minsa/noticias?filter%5Bterms%5D=retiro",
-      "sha256": "fd359cbac9282e87ce2b7bdc2b12f7b476ec545d17356f35da2a5c481c8861e7"
+      "sha256": "2cf0c7509c7aaf06ad51b3a2a688d20c74d4dcb6db739a89e4df0ad093c6f320"
     },
     {
       "url": "https://www.gob.pe/institucion/minsa/noticias?filter%5Bterms%5D=digesa",
-      "sha256": "7d5a1e6e9cd749ed9f555e24fdb9c0c1d8d852b07ee7b8946c28285bdf412119"
+      "sha256": "0b4c305aabd861901e8d34d43fdd863977f04c6d8da3752b53d036ecd61f8789"
     }
   ]
 }
